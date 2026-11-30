@@ -1,10 +1,10 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Problem–solution fit dan signal Interest."
+description: "Interest pitch konsep Starter Quest ke Kadiv Game Design GIM ITB - layered communication mengungkap hidden concern beban review PIC proyek."
 categories: [TAIDA, Interest]
 ---
 
@@ -22,4 +22,98 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Senin, 5 Oktober 2026, pukul 16.45–17.15 WIB, di ruang diskusi lantai 2 Labtek V ITB. Sesi lanjutan satu minggu setelah Minggu 6 untuk menyerahkan rekap keaktifan member baru Divisi Game Design kepada Tari dan menguji ketertarikan (*Interest*) terhadap kerangka solusi awal, disaksikan Dimas sebagai observer.
+
+**Persons dan relationship:** Gua (trainer game design, angkatan 2025) dan Tari (Kadiv Game Design, angkatan 2024). Setelah kolaborasi pengecekan data minggu lalu berjalan lancar tanpa mengganggu rutinitas divisi, trust operasional meningkat; Tari menunggu temuan lapangan sebelum memutuskan apakah perlu ada perubahan alur di divisinya.
+
+**Objective dan initial state:** State awal Tari: sudah berada di **Attention** (mengonfirmasi relevansi masalah dua anak baru bingung task awal dan takut merusak repo), namun belum mengetahui mekanisme solusi apa pun dan sangat sensitif terhadap tambahan beban kerja karena proyek divisi sedang mengejar milestone Oktober. Objective gua: menjembatani data Attention menjadi **Interest** yang jujur terhadap mekanisme *Starter Quest* (tanpa *feature dumping* atau melebih-lebihkan hasil), membaca *hidden concern* di balik pertanyaannya, dan menyesuaikan mekanisme berdasarkan respons tersebut.
+
+## Evidence
+
+::: {.evidence-block}
+Artefak dan catatan disusun dari dokumen rekap lapangan (5 Oktober), draf 1 halaman konsep di Notion yang ditunjukkan saat demo 90 detik, serta rekonstruksi dialog yang dicatat segera setelah sesi selesai bersama catatan Dimas. Kontribusi gua: melakukan wawancara singkat non-interogatif ke member pasif, memetakan rantai *problem–mechanism–benefit–value*, merancang purwarupa dokumen satu halaman, dan mengadaptasi pembagian peran reviewer secara langsung saat sesi.
+
+**1. Attention evidence dari tindak lanjut Minggu 6:**
+
+Dari daftar 12 member baru Game Design semester ini, tercatat 5 orang tidak hadir lagi setelah minggu ke-3. Gua menghubungi 4 dari 5 orang tersebut via chat personal secara santai (termasuk Rafi sebagai salah satu yang masih ragu); 3 orang membalas dengan pola konsisten: *"takut salah nge-push/ngerusak file proyek senior di Git/Discord"*, *"nggak tahu task awal mana yang aman dicoba buat pemula"*, dan *"sungkan nanya di grup besar karena keliatannya semua udah jalan."* Ketika ringkasan ini ditunjukkan di awal pertemuan, Tari mengonfirmasi: *"Oke, berarti 3 dari 5 anak yang pasif alasannya nyambung sama dua anak tim prototipe kemarin."*
+
+**2. Problem–Solution Link dan pemetaan Benefit–Value untuk Tari:**
+
+*Solution hypothesis:* Paket **Starter Quest** (bukan aplikasi baru) — satu lembar *Peta Ekspektasi 2 Minggu* + 1 *tugas latihan mini terisolasi di sandbox branch* sebelum masuk proyek utama.
+
+| Problem yang disepakati | Mechanism solusi | Expected benefit (langsung) | Value spesifik bagi Tari (Kadiv) |
+|---|---|---|---|
+| Member baru takut merusak repo/file proyek utama | Tugas awal dikerjakan di *sandbox branch* latihan yang terpisah total dari repo proyek aktif | Member baru berani mencoba workflow tim tanpa risiko merusak aset produksi | Mengurangi kekhawatiran build proyek tim terganggu dan mengurangi waktu perbaikan kesalahan dasar |
+| Member baru bingung mulai dari mana & sungkan bertanya | Satu halaman *Peta Ekspektasi 2 Minggu* berisi contoh kontribusi sesuai skill awal + alur tanya personal 10 menit | Member baru punya langkah awal yang jelas dan jalur aman untuk bertanya | Mengurangi pertanyaan berulang ke Kadiv dan mempercepat pemetaan siapa yang siap masuk proyek di minggu ke-3 |
+
+**3. Interest pitch (layered — Lapis 1 inti mekanisme + demo 90 detik, tanpa feature dumping):**
+
+> **Gua:** "Tar, dari temuan 3 anak tadi, akarnya bukan mereka nggak niat, tapi nggak punya ruang aman buat salah di awal. Gua nggak bikin platform atau aturan ribet — gua coba rangkum mekanismenya dalam konsep satu halaman bernama *Starter Quest*: isinya peta ekspektasi 2 minggu plus satu tugas latihan mini di branch sandbox terpisah sebelum mereka pegang task proyek beneran. Benefit langsungnya, anak baru bisa coba alur kerja tanpa takut ngerusak repo utama tim lo; dan buat lo sebagai Kadiv, harapannya pas minggu ke-3 lo dapet member yang udah paham alur dasar tanpa lo harus jawabin pertanyaan teknis dasar berulang kali. Ini baru draft Notion satu halaman. Bagian mana dari alur ini yang menurut lo masuk akal atau justru kelihatan bermasalah kalau diterapkan di Game Design?"
+
+*(Gua menunjukkan halaman Notion selama ~90 detik yang berisi bagan 3 langkah: Hari 1 Peta Ekspektasi → Hari 3–10 Mini Task di Sandbox → Hari 14 Cek Kesiapan, lalu berhenti dan menunggu reaksi Tari).*
+
+**4. Respons Tari, pembacaan hidden concern, dan adaptasi (Lapis 2):**
+
+> **Tari:** *(membaca tabel Notion ~40 detik)* "Konsep branch sandbox-nya oke sih, emang itu yang bikin anak baru kemarin parno. Tapi bentar — siapa yang tiap masuk angkatan baru nyiapin soal latihannya dan nge-review kerjaan 12 orang itu? Gua sama PIC proyek aja udah kewalahan ngejar milestone GDD bulan ini. Jangan-jangan niatnya bantu, malah nambah beban baru ke jadwal kita?"
+
+- **Pembacaan Hidden Concern:** Di balik pertanyaan teknis *"siapa yang nyiapin dan review?"*, concern sebenarnya adalah **kapasitas kerja PIC proyek aktif** dan kekhawatiran bahwa inisiatif trainer justru melimpahkan pekerjaan koordinasi tambahan kepada Kadiv/PIC proyek yang sedang padat.
+- **Adaptasi mekanisme di Lapis 2 (hanya membuka detail yang relevan dengan concern Tari):**
+
+> **Gua:** "Poin lo kena banget, Tar. Kalau Kadiv atau PIC proyek aktif yang harus bikin tugas baru dan nge-review 12 orang tiap batch, itu jelas nggak sustain dan malah kontra-produktif. Yang belum gua buka di lapis awal tadi: tugas sandbox-nya nggak dibuat tiap minggu, melainkan **satu template statis per semester** — misalnya bikin satu sketsa mekanik sederhana yang sama — dan **proses review 10 menitnya dipegang oleh trainer divisi seperti gua dan Dimas**, bukan oleh PIC proyek aktif. PIC dan lo nggak perlu menyentuh branch latihan sama sekali; lo baru terima daftar anak yang sudah lewat pemanasan di akhir minggu ke-2. Kalau pembagian bebannya kayak gitu, masih terasa memberatkan buat jadwal divisi atau layak kita lihat detail alur tugasnya?"
+>
+> **Tari:** "Oh, kalau template-nya standar sekali bikin dan yang nge-review itu trainer bukan PIC proyek, itu beda urusannya. Coba deh, minggu depan gua mau lihat contoh konkret isi satu tugas pemanasannya itu seberat apa buat anak baru — biar gua kebayang pas dibawa ke diskusi proyek."
+
+**5. State assessment sesudah sesi:**
+
+State Tari berpindah dari **Attention** menuju **Interest** (sinyal jelas: meminta melihat contoh konkret tugas pemanasan minggu depan untuk menilai *fit* terhadap kapasitas member baru, setelah concern beban kerja dijawab dengan mekanisme pembagian peran trainer vs PIC). Belum berada di **Desire** atau **Action**, karena Tari belum menyatakan keinginan mengadopsi maupun mengizinkan pilot.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Tari diposisikan sebagai pemimpin teknis yang melindungi waktu dan energi tim proyeknya. Gua tidak menafsirkan pertanyaannya sebagai penolakan atas konsep, melainkan ekspresi tanggung jawabnya menjaga milestone divisi tetap aman. |
+| Objective & state | Attention dibuktikan dulu dengan hasil wawancara 3 dari 5 member pasif sebelum membuka ide. Gua menjaga batas antara *Interest* dan *Desire/Action*: saat Tari tertarik melihat contoh tugas minggu depan, gua tidak mendesak dia langsung menyetujui penerapan untuk seluruh angkatan. |
+| Repertoire & language | Menerapkan *layered communication*: Lapis 1 hanya menjelaskan inti mekanisme (sandbox + peta ekspektasi) dalam ~35 detik plus demo 90 detik tanpa menumpuk fitur (tidak ada pembahasan gamifikasi atau otomatisasi bot). Bahasa diarahkan ke value bagi Tari ("dapet member yang udah paham alur dasar"), bukan kecanggihan alat. Kekurangan kecil: pembagian beban review oleh trainer baru dibuka di Lapis 2 setelah Tari menanyakannya, padahal sempat memicu kekhawatiran sesaat. |
+| Response & adaptation | Pertanyaan Tari mengungkap *hidden concern* beban kerja PIC proyek. Gua langsung memvalidasi kekhawatiran itu ("itu jelas nggak sustain") tanpa membela prototipe mentah-mentah, lalu mengadaptasi fokus penjelasan ke template statis sekali bikin dan isolasi peran reviewer pada trainer. |
+| Agreement/action | Disepakati langkah lanjut yang proporsional dengan state Interest: gua menyusun satu contoh konkret tugas latihan pemanasan dan menunjukkannya setelah UTS untuk ditinjau kesesuaiannya, tanpa komitmen pelaksanaan pilot terlebih dahulu. |
+| Relationship outcome | Kepercayaan Tari terhadap inisiatif ini terjaga karena gua menunjukkan kepedulian nyata pada beban timnya dan tidak menyembunyikan risiko effort di balik kata-kata "gampang kok". |
+
+## Penggunaan AI
+
+AI (Claude) digunakan **sebelum** pertemuan sebagai *skeptical character simulator* untuk melatih antisipasi pertanyaan kritis Kadiv.
+- **Instruksi penting:** *"Mainkan peran Kadiv divisi game development yang sudah mengakui masalah member baru bingung mulai, tapi sangat sibuk dan skeptis terhadap ide baru yang berpotensi menambah beban tim. Uji draft interest pitch gua."*
+- **Output yang digunakan, diubah, dan ditolak:** Dari simulasi tersebut, AI menyoroti bahwa draf awal gua terlalu fokus menjelaskan "apa isi halamannya" daripada "siapa yang mengerjakan review-nya", sehingga gua mulai memikirkan opsi pembagian beban ke trainer. Namun gua **menolak** usulan AI untuk memasukkan sistem *automated Discord bot reminder* dan *leaderboard badge* karena itu jelas *feature dumping* yang tidak perlu dan bertentangan dengan situasi nyata tim kami yang butuh solusi ringan.
+- **Pemeriksaan accuracy, privacy, dan authority:** Data 5 dari 12 member pasif dan kutipan 3 member dirangkum langsung dari catatan gua tanpa mencantumkan nama/username Discord mereka di prompt AI. Desain pembagian peran trainer vs PIC proyek berasal dari pengetahuan nyata struktur GIM ITB, bukan keputusan AI.
+- **Yang tetap dipelajari sebagai manusia:** Menahan dorongan untuk menjelaskan seluruh rencana sekaligus (*feature dumping*), membaca ketegangan nada saat Tari mempertanyakan beban kerja, dan menilai batas antara sekadar sopan versus ketertarikan sejati (*Interest*).
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Catatan observer (Dimas) setelah sesi: *"Cara lo berhenti setelah 90 detik buat nanya bagian mana yang bermasalah itu bikin Tari langsung buka concern aslinya. Tapi pas di pitch awal lo nggak nyebut sekilas siapa yang nge-review, jadi Tari sempat keburu mikir itu bakal jatuh ke PIC proyek."*
+
+**Adaptation/replay:** Dalam catatan persiapan pitch untuk pertemuan pasca-UTS (Minggu 9), gua langsung menambahkan satu klausa singkat di Lapis 1 setiap menawarkan alur baru: siapa *actor* yang menanggung beban pengerjaannya (*"dipegang oleh trainer, tanpa menyentuh waktu PIC proyek"*), sehingga kekhawatiran kapasitas tidak menjadi hambatan persepsi sebelum mekanisme dipahami.
+
+**Next practice:** Memproyeksikan dan menanyakan *constraint* beban kerja atau *resource* target secara proaktif di Lapis 1 sebelum menunggu target merasa terancam terlebih dahulu, serta mempersiapkan jembatan dari **Interest** menuju **Desire** bersama Tari setelah contoh tugas selesai disusun.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Mengenali peran Tari sebagai pelindung waktu tim proyek; menerjemahkan fitur sandbox/peta ke benefit & value spesifik bagi Kadiv |
+| Objective & State | 4 | Membedakan Attention (berbasis data 3/5 member) dengan Interest (meminta lihat contoh tugas); tidak melakukan *premature closing* |
+| Repertoire, Language & AI | 3 | *Layered communication* dan demo 90 detik berjalan baik tanpa feature dumping; AI dipakai sebagai simulator skeptis. Namun Lapis 1 belum mengantisipasi informasi pembagian beban reviewer sehingga sempat memicu kekhawatiran Tari |
+| Response & Adaptation | 4 | Mendeteksi *hidden concern* beban kerja PIC di balik pertanyaan teknis, mengakuinya secara jujur, dan langsung menawarkan mekanisme template statis + review trainer |
+| Agreement, Action & Relationship | 4 | Menghasilkan kesepakatan tindak lanjut yang pas untuk level Interest (meninjau contoh tugas pasca-UTS) sambil menjaga rasa aman dan kepercayaan Tari |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

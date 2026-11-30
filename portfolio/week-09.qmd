@@ -1,10 +1,10 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Membangun desired state bersama Kadiv Game Design GIM ITB - menggeser tujuan dari angka retensi menuju kejelasan kesiapan dan peran tanpa penilaian kaku."
 categories: [TAIDA, Desire]
 ---
 
@@ -22,4 +22,95 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Kamis, 22 Oktober 2026, pukul 19.30–20.05 WIB, sesi diskusi tatap muka di area duduk Gazebo Timur ITB (ditambah konfirmasi tindak lanjut via Discord ke Kak Dani sebagai mentor eksternal). Pertemuan dilakukan pasca-UTS sesuai kesepakatan Minggu 7 untuk meninjau contoh konkret tugas pemanasan *Starter Quest* dan menguji keselarasan *desired state* Tari.
+
+**Persons dan relationship:** Gua (trainer game design, angkatan 2025) dan Tari (Kadiv Game Design, angkatan 2024). Tari sudah melewati tahap *Attention* dan *Interest*; kini hubungannya berada pada posisi evaluatif — menilai apakah hasil yang dijanjikan solusi ini memang keadaan yang ia inginkan bagi divisinya, lengkap dengan risiko dan syarat batasnya.
+
+**Objective dan initial state:** State awal Tari: *Interest* terhadap konsep template statis + review oleh trainer, namun belum tentu menginginkan implementasi karena masih mengkhawatirkan dampak psikologis ke member baru ("takut terkesan elitis atau menambah tekanan seperti kuliah"). Asumsi awal gua sebelum masuk sesi: *desired state* Tari adalah menaikkan persentase retensi member baru dari ~58% menjadi di atas 85%. Objective gua: menggali *desired state* nyata milik Tari (bukan memaksakan target versi gua), menyajikan rantai *feature–benefit–value–outcome* sebagai hipotesis yang terbuka terhadap koreksi, serta membahas risiko dan ambang bukti (*evidence threshold*) secara jujur dengan tetap menjaga *informed choice*.
+
+## Evidence
+
+::: {.evidence-block}
+Artefak berupa draf perbandingan *current–desired state* (yang direvisi langsung setelah pernyataan Tari), rantai hipotesis *value chain*, rekonstruksi percakapan 22 Oktober, dan catatan feedback Kak Dani yang dihubungi pada 23 Oktober. Kontribusi gua: mengajukan *future-state questions* terbuka sebelum mempresentasikan target versi sendiri, mengakui ketidakpastian rantai hipotesis, serta mengubah desain status tugas menjadi non-evaluatif.
+
+**1. Dialog penggalian desired state, koreksi asumsi, dan pembahasan risiko:**
+
+> **Gua:** "Tar, sebelum kita lihat contoh tugas pemanasannya detail, gua mau pastiin satu hal biar nggak salah arah. Kalau program ini beneran jalan sesuai harapan lo, keadaan nyata apa di awal bulan kedua yang bikin lo ngerasa masalah tim lo teratasi? Sebelumnya gua sempet nebak mungkin lo ngejar angka retensi naik di atas 80%?"
+>
+> **Tari:** "Jujur Mer, gua nggak ngejar angka retensi 80–90% terus anak baru dipaksa bertahan padahal emang nggak cocok sama ritme proyek. Yang paling bikin gua pusing sekarang itu **ketidakpastian** — pas masuk bulan kedua, gua harus nebak-nebak siapa yang beneran siap dikasih task dan siapa yang sebenarnya udah hilang tanpa kabar. Desired state versi gua simpel: pas sprint baru dibuka, gua punya daftar jelas anak yang siap pegang task dasar tanpa harus gua ajarin Git atau alur dokumen dari nol tengah malam — dan kalaupun ada yang mundur, mereka cabut baik-baik atau pindah ke peran ringan, nggak *ghosting*."
+>
+> **Gua:** "Oke, itu ngerubah framing gua jauh sih. Jadi targetnya bukan menahan semua orang dengan angka tinggi, tapi **kejelasan kesiapan dan peran** di awal bulan kedua. Nah, kalau menurut lo gitu, ini risiko yang gua masih jujur ragu: di contoh tugas sandbox yang gua bawa ini, ada kemungkinan anak yang belum sempat nyelesain dalam 2 minggu malah merasa minder dan menganggap GIM itu kaku kayak tugas mata kuliah — efeknya malah bikin mereka makin cepet pergi."
+>
+> **Tari:** "Nah iya, itu persis yang gua takutin! Kemarin Kak Dani juga pernah wanti-wanti jangan bikin kesan kayak audisi jilid dua. Kalau di tugas lo ada status 'lulus/gagal', gua keberatan."
+>
+> **Gua:** "Sepakat, gua nggak mau ada status gagal. Gimana kalau kita ubah: labelnya bukan 'uji kelayakan', tapi **'Latihan Pemanasan Opsional'** — tidak ada skor lulus atau gagal. Dan kalau di akhir minggu pertama ada anak yang merasa teknis game design atau Git terlalu berat di tengah jadwal kuliah, di formulir check-in langsung ada opsi pindah kontribusi ke *playtesting* atau catatan dokumentasi. Dengan batas 14 hari dan hanya dicoba ke 4–5 anak baru yang sekarang lagi pasif, lo sendiri kepengin nggak lihat kondisi papan sprint kayak gitu bulan depan?"
+>
+> **Tari:** "Kalau formatnya tanpa label 'gagal' plus ada jalur *playtesting* buat yang sibuk, jujur gua pengen banget lihat bulan depan board tim gua udah nggak perlu tebak-tebakan lagi. Tapi sebelum jalan, gua tetep harus pastiin izin ke Bima (HR) dan cek bentrok nggak sama jadwal PIC proyek utama — soalnya gua nggak berwenang ngumumin ini atas nama divisi di jalur resmi UKM sendirian."
+
+**2. Tabel Current State vs Desired State milik Tari (diperbarui pasca-dialog):**
+
+| Elemen | Rumusan milik Tari (bukan asumsi awal gua) |
+|---|---|
+| **Current state** | 5 dari 12 member baru pasif tanpa kabar; Kadiv menebak-nebak kesiapan kontributor di papan sprint dan sering menambal pengajaran alur dasar secara mendadak di luar jam kerja |
+| **Desired state** | Kejelasan peta kesiapan di awal bulan kedua: Kadiv tahu pasti siapa yang siap memegang task dasar tanpa bimbingan dasar ulang, sementara member yang sibuk punya opsi pindah peran ringan secara terbuka tanpa *ghosting* |
+| **Must-keep conditions** | Tidak ada label "lulus/gagal" yang terasa seperti seleksi kedua; tidak menyentuh waktu kerja PIC proyek utama |
+| **Value bagi Tari** | Kepastian distribusi beban sprint dan ketenangan perencanaan tim tanpa menanggung beban pembinaan dasar mendadak |
+| **Acceptable risk** | Uji coba kecil (4–5 member pasif selama 14 hari), dapat dihentikan kapan saja di hari ke-7 bila member merasa terbebani |
+| **Evidence threshold** | Minimal 3 dari 5 peserta pilot menyelesaikan 1 pemanasan atau menyatakan pilihan perannya secara terbuka dalam 14 hari tanpa keluhan bahwa formatnya mengintimidasi |
+
+**3. Feature → Benefit → Value → Outcome Chain (sebagai hipotesis terbuka):**
+
+`1 template pemanasan opsional di sandbox + pilihan jalur playtesting` → member baru mengalami alur kerja aman tanpa takut salah atau dihakimi → trainer mendapat sinyal kesiapan konkret & member merasa punya pilihan peran sesuai kapasitas kuliah → Kadiv memulai sprint bulan kedua dengan daftar kontributor jelas dan minim *ghosting*.
+
+*Uncertainty yang dinyatakan eksplisit saat sesi:* Rantai ini tetap hipotesis; jika alasan pasif member ternyata murni bentrok jadwal UTS/UAS di kampus dan bukan kebingungan teknis, pemanasan di sandbox saja tidak akan mengubah keaktifan mereka secara signifikan.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Mengenali karakter Tari sebagai pemimpin yang menjaga kesehatan psikologis dan budaya inklusif UKM, di samping ketakutannya pada inefisiensi sprint. Pertanyaan terbuka di awal memberi otoritas penuh pada Tari untuk mendefinisikan arti "berhasil" baginya. |
+| Objective & state | Membedakan *Interest* ("gimana mekanismenya?") dengan *Desire* ("gua pengen banget lihat kondisi papan sprint jelas bulan depan"). Gua tidak menggunakan tekanan urgensi palsu ("kalau nggak sekarang, batch ini hilang") dan membiarkan Tari menyertakan syarat otoritas eksternal (Bima HR & PIC proyek) sebagai bagian dari *informed choice*. |
+| Repertoire & language | Menggunakan *future-state question* ("keadaan nyata apa di awal bulan kedua..."), transparansi risiko (mengakui sendiri potensi rasa minder member sebelum ditegur Tari), dan penyajian *value chain* sebagai hipotesis. Namun pada menit pembuka, gua sempat menyinggung asumsi angka retensi 80% terlebih dahulu sebelum Tari mengoreksinya ke "kejelasan kesiapan". |
+| Response & adaptation | Ketika Tari menolak format "lulus/gagal" karena risiko kesan seleksi kedua, gua langsung meninggalkan istilah uji kelayakan, menggantinya menjadi *Latihan Pemanasan Opsional*, dan menambahkan opsi jalur *playtesting*/dokumentasi. Perubahan arsitektur solusi ini lahir dari respons aktual Tari, bukan sekadar perubahan kata manis. |
+| Agreement/action | Tercapai *state Desire* yang matang dan pengakuan batas otoritas: sebelum eksekusi pilot, perlu clearance dari Bima (HR) dan koordinasi batas repo dengan PIC proyek aktif (ditindaklanjuti di Minggu 10). Belum ada keputusan eksekusi final di sesi ini karena memang belum melewati pemegang otoritas lain. |
+| Relationship outcome | Relasi berkembang menjadi sejajar dan terbuka — Tari nyaman mengatakan "gua keberatan" tanpa khawatir melukai usaha gua menyusun prototipe, justru karena risiko sudah dibuka bersama di meja. |
+
+## Penggunaan AI
+
+AI (Claude) digunakan **sebelum** pertemuan sebagai *outcome critic* untuk mengecek rantai `feature–benefit–value–outcome` dan mendeteksi asumsi tersembunyi.
+- **Instruksi penting:** *"Tinjau rantai value dan draft desire pitch ini. Pisahkan feature, benefit, value, dan outcome. Tandai lompatan logika, overpromise, atau asumsi tentang apa yang sebenarnya diinginkan Kadiv."*
+- **Output yang digunakan, diubah, dan ditolak:** AI mengkritik asumsi gua bahwa Kadiv pasti menginginkan "angka retensi tinggi (85%)" karena bisa jadi target justru menginginkan *prediktabilitas* tim meskipun jumlahnya lebih kecil. Insight itu memicu gua menyiapkan pertanyaan pembuka tentang definisi keberhasilan Tari sendiri — yang terbukti benar saat Tari mengoreksi target retensi gua. Sebaliknya, gua **menolak** kalimat closing yang disarankan AI (*"tanpa pemanasan ini, GIM berisiko kehilangan separuh kader potensialnya"*) karena menggunakan rasa takut dan tidak memiliki bukti kausal.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tidak ada data identitas personal mahasiswa lain yang dimasukkan ke AI. Semua ambang batas risiko (*evidence threshold* 3 dari 5 peserta, 14 hari) dirumuskan dan disepakati bersama Tari sebagai manusia pemegang konteks nyata.
+- **Yang tetap dipelajari sebagai manusia:** Menangkap nilai budaya komunitas UKM ("tidak boleh terasa seperti kuliah/seleksi kedua") dari konteks historis Kak Dani & Tari, serta menjaga keberanian mengakui kelemahan konsep sendiri di hadapan target.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Sehari setelah diskusi (23 Oktober), gua mengirim ringkasan dua paragraf *current–desired state* hasil revisi kepada Kak Dani (alumni/mentor dari Minggu 5) via chat. Kak Dani merespons: *"Bagus banget lo nggak ngotot ngejar angka retensi. Fokus ke 'kejelasan kesiapan tanpa kesan seleksi kedua' itu jauh lebih sehat buat kultur GIM dan nggak bikin anak baru ngerasa dijebak."*
+
+**Adaptation/replay:** Berdasarkan penegasan Tari tentang jalur *playtesting* dan komentar Kak Dani, gua merevisi halaman Notion *Starter Quest* dengan menghapus seluruh kata "tes/evaluasi/lulus" dan menambahkan menu *Pilih Jalur Ringan* di bagian paling atas halaman sebelum pertemuan koordinasi izin dengan HR (Bima) minggu berikutnya.
+
+**Next practice:** Memetakan seluruh *barrier* (waktu, effort, risiko, perubahan) dan pemegang *authority* (Bima HR, PIC proyek, trainer) untuk mengubah **Desire** Tari yang sudah jelas ini menjadi **Agreement & Action** yang operasional tanpa melangkahi otoritas siapa pun.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Desired state dibangun langsung dengan bahasa dan nilai Tari ("kejelasan kesiapan", anti kesan seleksi kedua), membuang proyeksi target pribadi gua |
+| Objective & State | 4 | Current state, desired state, must-keep conditions, risk, dan evidence threshold (3/5 dalam 14 hari) eksplisit dan membedakan Desire dari Action |
+| Repertoire, Language & AI | 3 | Value chain disajikan sebagai hipotesis dengan pengakuan risiko jujur; AI dipakai sebagai critic dan saran fear-appeal ditolak. Masih perlu memperbaiki pembukaan agar tidak membawa angka target asumsi (80%) sebelum bertanya |
+| Response & Adaptation | 4 | Penolakan Tari terhadap format "lulus/gagal" langsung mengubah desain solusi menjadi pemanasan opsional + opsi jalur playtesting |
+| Agreement, Action & Relationship | 3 | Informed choice dan batas otoritas (perlu clearance Bima & PIC proyek) dijaga dengan jujur; hubungan tetap terbuka meski eksekusi pilot baru akan dinegosiasikan dengan pihak berwenang di tahap berikutnya |
+
+**Total:** 18 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

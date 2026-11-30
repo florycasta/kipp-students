@@ -1,10 +1,10 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
+description: "Fasilitasi negosiasi 5 stakeholder GIM ITB pasca micro-pilot Starter Quest - memecah false consensus, membuka suara member baru, dan mencatat specific dissent."
 categories: [Negotiation, Stakeholder]
 ---
 
@@ -22,4 +22,116 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Rabu, 11 November 2026, pukul 19.30–20.55 WIB. Rapat evaluasi micro-pilot dan negosiasi lintas divisi melalui Discord Voice Channel (berbagi papan catatan bersama di Notion) — tepat pada *review point* yang disepakati di Minggu 10.
+
+**Persons dan relationship:** Gua berperan sebagai **fasilitator sekaligus inisiator pilot** menghadapi lima stakeholder UKM GIM ITB dengan kekuasaan, prioritas, dan TAIDA state berbeda:
+1. **Naufal** (Ketua Umum GIM, angkatan 2023) — otoritas tertinggi UKM, masa jabatannya tinggal ~1 bulan menjelang Musyawarah Anggota Desember.
+2. **Bima** (Kadiv HR/Internal, angkatan 2024) — pemegang otoritas SOP anggota dan komunikasi resmi ke maba.
+3. **Tari** (Kadiv Game Design, angkatan 2024) — mitra micro-pilot 14 hari.
+4. **Rendra** (Kadiv Programming, angkatan 2024) — belum pernah terlibat di pilot sebelumnya, timnya sedang mengejar deadline game jam internal.
+5. **Rafi** (Perwakilan member baru hasil audisi 2026 dan salah satu peserta micro-pilot) — stakeholder dengan kekuasaan struktural paling rendah di ruang rapat.
+
+**Objective dan initial state:** Hasil micro-pilot 14 hari di Game Design (4 dari 5 member pasif merespons, 3 menyelesaikan pemanasan dan siap masuk sprint proyek, 1 orang memilih pindah ke peran event non-teknis secara terbuka tanpa *ghosting*) menarik perhatian Ketua Umum untuk diperluas ke semua divisi. Namun di awal rapat, muncul ketegangan antara dorongan Naufal untuk mewajibkan program ini secara seragam vs keberatan tersembunyi divisi lain dan kecanggungan member baru. Objective gua: memfasilitasi pergeseran dari perdebatan *position* menuju penggalian *interest*, mencegah *false consensus* akibat ketimpangan kuasa (*power imbalance*), menghasilkan *option space* beserta *trade-off* yang transparan, dan mencapai kesepakatan feasible yang tetap mencatat *specific dissent*.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh catatan peta stakeholder sebelum/sesudah, papan opsi & trade-off, transkrip poin krusial rapat 11 November, notulen kesepakatan + dissent, serta log DM repair pasca-rapat dengan Rafi dan catatan feedback Tari didokumentasikan langsung di bawah ini. Kontribusi gua: menyusun stakeholder map lintas TAIDA state, menginterupsi dominasi senior untuk memanggil suara yang diam, merumuskan *common ground* yang bisa diuji, memfasilitasi opsi modular dua jalur, dan mendokumentasikan dissent secara utuh.
+
+**1. Stakeholder Person Map dan Multi-State TAIDA:**
+
+| Person & Character | Position awal | Underlying Interest & Constraint | Authority | TAIDA state saat masuk rapat |
+|---|---|---|---|---|
+| **Naufal** (Ketua Umum, 2023) — mengejar legacy kaderisasi akhir tahun | "Wajibkan Starter Quest ke semua 4 divisi mulai minggu depan dengan target 75% selesai!" | Ingin laporan kaderisasi GIM terlihat kuat sebelum lengser Desember; constraint waktu kepengurusan tersisa 1 bulan | Final sign-off kebijakan lintas UKM | **Action terburu-buru** (ingin langsung scale penuh tanpa melihat constraint divisi lain) |
+| **Bima** (Kadiv HR, 2024) — penjaga ketertiban data & SOP | "Semua alur absensi & pendaftaran pemanasan harus terpusat lewat 1 form HR, jangan divisi jalan sendiri." | Mencegah data keaktifan terpecah dan info ke maba tumpang tindih; constraint hanya punya 3 staf aktif | Menyetujui SOP administrasi anggota | **Interest** (setuju manfaatnya, skeptis bila desentralisasi mengacaukan data HR) |
+| **Tari** (Kadiv Game Design, 2024) — praktisi hasil pilot | "Jangan dijadiin tes wajib pakai angka 75%! Yang bikin berhasil kemarin justru sifatnya santai dan tanpa nilai." | Mempertahankan kenyamanan psikologis maba & kejelasan kesiapan proyek tanpa menambah beban PIC | Pemilik teknis Game Design | **Desire / Protektif** terhadap *must-keep condition* non-evaluatif |
+| **Rendra** (Kadiv Programming, 2024) — pragmatis teknis yang kejar deadline | *(Awalnya diam)* lalu: "Programming nggak sempat bikin & review modul pemanasan baru — baca dokumentasi repo aja cukup." | Menjaga jam kerja 2 senior/trainer Programming untuk deadline build; kekurangan reviewer | Penentu alur kerja divisi Programming | **Target / Unaware-Resistant** (belum melihat kecocokan solusi untuk beban divisinya) |
+| **Rafi** (Member baru, 2026) — peserta pilot, power paling rendah | *(Diam ~20 menit awal karena segan)* lalu: "Yang bikin jalan kemarin itu buddy-nya, tapi jangan dipaksa selesai seminggu pas minggu kuis." | Rasa aman bertanya hal dasar tanpa dihakimi & fleksibilitas jadwal kuliah | Bisa memilih aktif atau pasif | **Desire bersyarat** (butuh jaminan fleksibilitas & ruang aman) |
+
+**2. Common Ground spesifik (dirumuskan untuk menilai opsi):**
+
+> *"Semua pihak membutuhkan cara agar member baru tahu langkah kontribusi pertamanya sebelum masuk proyek aktif dan tidak menghilang mendadak, tanpa membebani jam kerja reviewer teknis yang terbatas maupun membuat maba merasa seperti mengikuti tes kuliah wajib di minggu ujian."*
+
+**3. Cuplikan Negosiasi — Menguji Silence dan Menangani Power Imbalance:**
+
+Pada menit ke-25, Naufal mendorong agar "semua divisi langsung wajib jalan minggu depan", dan Bima mengangguk setuju soal integrasi form HR. Sementara itu, Rendra membisu dan Rafi sempat mencoba membuka mic lalu menutupnya kembali ketika Naufal masih berbicara (*power imbalance*). Gua memutuskan menahan palu kesepakatan untuk menguji keheningan (*silence ≠ consent*):
+
+> **Gua:** "Tunggu sebentar semuanya sebelum kita ketok kewajiban ke semua divisi. Dari tadi yang banyak bersuara baru Kak Naufal, Bima, dan Tari. Gua lihat dua pihak masih diam: Rendra dari Programming yang belum ikut pilot kemarin, dan Rafi sebagai satu-satunya anak baru di ruangan ini — tadi gua lihat mic lo sempet nyala sebentar pas Kak Naufal ngomong. Biar nggak jadi kesepakatan semu, gua minta dua suara ini dulu: **Rafi**, kalau sistem ini diwajibin lintas divisi dan dipasang target 75%, efek nyatanya ke anak baru gimana? Lalu **Ren**, dengan kondisi trainer Programming lo sekarang, beban bikin tugas pemanasan realistis nggak?"
+>
+> **Rafi:** *(agak ragu di awal)* "Maaf kak baru ngomong... Jujur kemarin gua berani nyoba justru karena nggak ada tulisan 'wajib lulus'. Kalau langsung diwajibin 75% terus tenggatnya mepet minggu kuis, gua sama temen-temen pasti nganggepnya kayak praktikum lagi — malah bikin takut salah dan makin males buka Discord."
+>
+> **Rendra:** "Nah, dari sisi Programming juga jujur nggak realistis kalau harus bikin tugas sandbox baru dan review tiap anak. Gua sekarang cuma berdua yang megang review PR buat game jam. Gua bukan nggak peduli sama anak baru, tapi gua nggak punya orang."
+>
+> **Gua:** "Oke, sekarang kepentingan aslinya keluar semua: Kak Naufal perlu bukti progres kaderisasi yang terukur sebelum Desember; Bima butuh pencatatan satu pintu di HR; Tari & Rafi perlu suasana aman tanpa label wajib-lulus; dan Rendra nggak sanggup bikin tugas tambahan karena hanya punya 2 reviewer. Dengan empat syarat ini, opsi 'wajib seragam 4 divisi' jelas gagal di lapangan."
+
+**4. Option Space dan Trade-Off Table (ditampilkan di layar Notion bersama):**
+
+| Opsi | Pemenuhan Interest Naufal (KPI) | Keseragaman Data Bima (HR) | Beban Reviewer Rendra | Rasa Aman Maba (Tari & Rafi) | Keputusan |
+|---|---|---|---|---|---|
+| **Opsi A:** Wajib seragam 4 divisi + target 75% | Tinggi | Tinggi | Sangat berat (tak feasible) | Rendah (terasa seperti tes) | Ditolak |
+| **Opsi B:** **Modular Opt-In 2 Jalur + 1 Sheet HR Terpadu** | Sedang (terukur partisipasi, bukan angka lulus) | Tinggi (1 formulir tracking HR) | Ringan (Programming cukup 1× sesi *Repo Q&A* 30 menit, tanpa modul tugas) | Tinggi (tetap opsional di GD & Art; tanpa label nilai) | **Dipilih (Sufficient Agreement)** |
+| **Opsi C:** Buddy-only tanpa modul/Q&A sama sekali | Rendah | Sedang | Ringan | Tinggi, tapi tak memberi sinyal kesiapan ke Kadiv | Ditolak |
+| **Opsi D:** Tunda penuh ke kepengurusan Januari | Nol sebelum Desember | Tinggi | Nol sekarang | Kehilangan momentum batch saat ini | Ditolak |
+
+**5. Final Sufficient Agreement dan Specific Dissent (masa transisi 12 Nov – 12 Des 2026):**
+
+- **Disepakati (Sufficient Agreement):** Menerapkan **Opsi B** selama 1 bulan masa transisi sebelum Musyawarah Anggota: (1) Bima membuat 1 sheet pelacakan terpadu status aktif/butuh arahan bagi seluruh member baru; (2) Divisi Game Design (Tari/Omerio) & Divisi Art (yang menyatakan siap mengadaptasi template) menjalankan *Starter Quest* opsional 2 minggu; (3) Divisi Programming (Rendra) cukup mengadakan 1 sesi *Repo Walkthrough Q&A* 30 menit gabungan tanpa tugas tambahan; (4) Evaluasi bersama tanggal **12 Desember 2026** untuk diserahkan sebagai rekomendasi ke pengurus baru.
+- **Specific Dissent yang Tetap Dicatat:**
+  1. **Naufal** tetap mencatat ketidaksetujuan bahwa tanpa target persentase kelulusan yang tegas, laporan akhir tahun ke pembina UKM kurang memiliki angka pencapaian keras — disepakati solusinya ia melaporkan *jumlah peserta terbantu dan penurunan kasus ghosting* bukan persentase wajib.
+  2. **Rendra** mencatat syarat darurat bahwa jika beban bugfix game jam memuncak di akhir November, sesi live Q&A Programming boleh diganti menjadi rekaman video walkthrough 10 menit + thread tanya jawab asinkron.
+
+**6. Relationship Review & Repair Pasca-Rapat:**
+
+- **Repair kepada Rafi (via DM pukul 21.15 WIB):** *"Fi, makasih banget tadi udah berani ngomong jujur di depan Ketum dan Kadiv. Maaf tadi di menit awal gua kurang cepet motong buat kasih lo giliran waktu mic lo kebuka."* Rafi membalas: *"Aman kak, awalnya emang grogi banget takut nyela Kak Naufal, tapi pas lo lempar pertanyaan terus poin 'jangan kayak praktikum' beneran masuk kesepakatan, gua ngerasa suara anak baru diitung banget."*
+- **Cek hubungan dengan Naufal (via chat 21.30 WIB):** Gua mengonfirmasi ulang apakah Naufal puas bahwa keberatannya soal laporan pembina tetap tercatat di notulen; Naufal menjawab: *"Oke Mer, gua ngerti posisi Rendra sama anak baru. Selama data partisipasi di sheet HR rapi buat laporan Desember, gua bisa bawa ini ke pembina."*
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Lima stakeholder dipetakan dengan *TAIDA state* yang berbeda-beda (Naufal di *Action* terburu-buru, Bima di *Interest*, Tari di *Desire*, Rendra di *Target*, Rafi di *Desire bersyarat*), mencegah kesalahan fatal memakai satu argumen untuk semua orang. |
+| Objective & state | Memisahkan *position* ("harus wajib 75%!" / "nggak usah modul!") dari *underlying interest* (akuntabilitas laporan, konsistensi sheet HR, keterbatasan 2 reviewer, rasa aman maba). Menguji keheningan Rendra dan Rafi berhasil mencegah *false consensus* di menit ke-25. |
+| Repertoire & language | Menggunakan teknik fasilitasi: menghentikan keputusan prematur, memanggil secara spesifik suara berkuasa rendah (*turn-giving*), *fair paraphrasing* empat kepentingan secara sejajar, dan menyajikan matriks *trade-off* visual. Namun, feedback Tari menunjukkan gua sempat merangkum perdebatan antar-Kadiv terlalu panjang sebelum membuka ruang bicara untuk Rendra. |
+| Response & adaptation | Penolakan Rendra akibat hanya punya 2 reviewer mengubah desain program dari "wajib modul seragam 4 divisi" menjadi "arsitektur modular 2 jalur" (*Starter Quest* untuk GD/Art, *Repo Q&A* 30 menit untuk Programming) — opsi yang lahir langsung dari *constraint* lapangan, bukan pemaksaan awal. |
+| Agreement/action | Menghasilkan *sufficient agreement* yang operasional lengkap dengan pembagian owner per divisi, jadwal evaluasi 12 Desember, sekaligus mendokumentasikan dua *specific dissent* (Naufal & Rendra) alih-alih menghapusnya demi konsensus palsu. |
+| Relationship outcome | Seluruh pihak keluar dari rapat tanpa rasa dikalahkan: Rendra merasa kapasitas timnya dihormati, Naufal tetap mendapat data untuk laporan pembina, dan *repair* via DM dengan Rafi memulihkan rasa aman suara minoritas. |
+
+## Penggunaan AI
+
+AI (Claude) digunakan **sebelum** rapat (10 November malam) sebagai simulator latihan untuk menguji kemungkinan benturan *position* antar-stakeholder.
+- **Instruksi penting:** *"Saya akan memfasilitasi rapat dengan Ketua Umum yang ingin mewajibkan program ke semua divisi, Kadiv Programming yang kekurangan reviewer, dan 1 anggota baru yang cenderung diam. Bantu buatkan daftar 4 opsi kompromi dan format tabel trade-off kosong untuk saya uji di rapat."*
+- **Output yang digunakan, diubah, dan ditolak:** Kerangka tabel perbandingan opsi berdasarkan 4 kolom kepentingan dipakai di Notion saat rapat, namun isi konkret *Opsi B* (jalur *Repo Walkthrough Q&A* 30 menit + opsi fallback video 10 menit) serta dua *specific dissent* lahir murni dari dialog aktual Rendra, Rafi, Bima, dan Naufal di Discord. Gua **menolak** usulan AI untuk memakai sistem *voting anonim* langsung di menit ke-20 karena voting sebelum menggali *constraint* Programming akan memojokkan Rendra dan mengabaikan Rafi.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tidak ada nama asli lengkap atau data sensitif pengurus yang dikirimkan ke AI; seluruh kesepakatan dan catatan *dissent* dikonfirmasi langsung oleh kelima manusia di akhir sesi Discord sebelum notulen ditutup.
+- **Yang tetap dipelajari sebagai manusia:** Kepekaan membaca sinyal visual kecil di Discord (indikator mic Rafi menyala sebentar lalu mati saat Naufal berbicara), keberanian menahan dorongan Ketua Umum agar tidak terjadi *false consensus*, dan empati melakukan *repair* pribadi setelah rapat.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tari mengirim komentar via chat setelah rapat (21.10 WIB): *"Keren tadi lo berani nahan Kak Naufal pas hampir ketok palu, apalagi pas nanya Rafi sama Rendra. Cuma pas di tengah sebelum ngoper ke Rendra, rangkuman lo soal argumen gua dan Bima agak kepanjangan — hampir bikin fokus rapat turun."*
+
+**Adaptation/replay:** Di catatan panduan fasilitator pribadi gua untuk forum komunitas minggu berikutnya (Minggu 12), gua menetapkan batas aturan keras untuk diri sendiri: *ringkasan fasilitator maksimal 20–30 detik (maksimum 3 kalimat) sebelum wajib melempar giliran ke peserta lain*, terutama ke pihak yang belum bersuara.
+
+**Next practice:** Menerapkan fasilitasi multi-pihak pada skala **komunitas dengan sejarah interaksi dan ketimpangan akses yang lebih kompleks** (Minggu 12) dengan ringkasan yang lebih padat dan *round-robin* sejak awal sesi.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Lima stakeholder dipetakan lintas character, authority, constraint, dan TAIDA state; secara aktif melindungi suara Rafi (power rendah) |
+| Objective & State | 4 | Memecah *false consensus* di menit ke-25 dengan menguji diamnya Rafi & Rendra; memisahkan *position* dari *interest* serta membangun *common ground* teruji |
+| Repertoire, Language & AI | 3 | Fair paraphrase, matriks trade-off 4 opsi, dan batas penggunaan AI berjalan baik; namun ringkasan tengah rapat agak bertele-tele sebelum mengoper giliran ke Rendra sesuai feedback Tari |
+| Response & Adaptation | 4 | Keterbatasan 2 reviewer di Programming langsung menggeser desain menjadi 2-jalur modular opt-in + fallback video asinkron |
+| Agreement, Action & Relationship | 4 | Sufficient agreement + 2 specific dissent tercatat utuh, review 12 Des jelas, dan repair personal via DM ke Rafi menjaga kepercayaan jangka panjang |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

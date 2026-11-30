@@ -1,10 +1,10 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
+description: "Deliberasi komunitas penghuni kos, penjaga kos, Ketua RT, dan tetangga gang di Cisitu - 3 frame, 5 opsi, round-robin, safeguard, dan hasil pilot 14 hari."
 categories: [Community, Deliberation]
 ---
 
@@ -22,4 +22,122 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Forum warga & penghuni pada **Minggu, 15 November 2026**, pukul 19.30–20.45 WIB di teras rumah kos tempat tinggal gua di kawasan Cisitu, Bandung; dilanjutkan pelaksanaan **pilot 14 hari (16–29 November 2026)** dan pertemuan evaluasi singkat pada **Minggu, 29 November 2026 pukul 19.00 WIB**. Fajar (teman satu kos yang ikut hadir) bertugas sebagai pencatat/observer sesi.
+
+**Persons dan relationship:** Komunitas lintas peran di satu gang kos kecil yang membawa *memory* gesekan dari semester sebelumnya:
+- **Ibu Sari** (warga tetap 12 tahun, pemilik warung & rumah persis sebelah kos yang memiliki balita dan orang tua lansia) — memiliki pengalaman kesal berulang di semester lalu.
+- **Pak Hendra** (Ketua RT setempat) — otoritas ketertiban lingkungan yang ditekan warga sekitar untuk bersikap tegas.
+- **Mas Anto** (penjaga kos sekaligus pekerja serabutan yang tinggal di kamar bawah) — pihak berkuasa paling rentan (*power* terendah) karena digaji oleh pemilik kos namun tiap hari terjepit di tengah keluhan warga vs penghuni.
+- **Dito** (mahasiswa tingkat akhir / asisten lab penghuni kos yang sering baru pulang pukul 22.30–23.30) — butuh akses pulang tanpa terkurung gembok.
+- **Rian** (penghuni kos anggota komunitas game yang kamar berjendelanya menghadap langsung ke rumah Ibu Sari) dan 3 penghuni lain (termasuk **Bagas**, mahasiswa yang jarang di kos malam, serta **Nanda** dan **Fajar**).
+- *Catatan otoritas absen:* **Bu Maya** (pemilik bangunan kos yang tinggal di luar kota) tidak bisa hadir langsung, tetapi memberi mandat diskusi dan izin uji coba penandaan ruang kepada gua sebagai koordinator penghuni melalui pesan WhatsApp sebelum pertemuan.
+
+**Objective dan initial state:** Ketegangan memuncak setelah 3 kali dalam sebulan terakhir motor penghuni kos parkir meluber menghalangi akses gang pagi dan suara tawa/obrolan malam lewat pukul 23.30 menembus rumah Ibu Sari. Kedua kubu sudah saling menuduh di grup terpisah ("anak kos seenaknya" vs "tetangga cari-cari masalah dan mau mengunci pagar jam 10"). Objective gua sebagai fasilitator komunitas: memetakan warga sebagai *persons* yang beragam (bukan dua faksi "warga vs anak kos"), memisahkan *fact–story–value–position*, menguji sedikitnya tiga *frames* dan lima *options*, melindungi suara berkuasa rendah (Mas Anto) lewat *round-robin*, dan menghasilkan *sufficient agreement* + *safeguards* + pilot terukur selama 14 hari.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh catatan peta komunitas, analisis tiga frame & lima opsi, cuplikan dialog *round-robin* 15 November, detail kesepakatan & *safeguards*, catatan observer Fajar, dan hasil pengukuran pilot 14 hari per 29 November 2026 dihimpun langsung dari notulen forum warga dan log kejadian di grup koordinasi kos. Kontribusi gua: menginisiasi pertemuan tatap muka agar tidak berlanjut perang sindiran, memetakan 6 *person* dengan fakta terpisah dari cerita/dugaan, memfasilitasi *round-robin*, menyusun dokumen aturan ringkas & garis batas parkir bersama Dito, serta memimpin evaluasi hari ke-14.
+
+**1. Community Person Map — Fact, Story, Value, dan Position (bukan faksi homogen):**
+
+| Person | Fact yang dibawa | Story / Interpretation | Value utama | Position awal |
+|---|---|---|---|---|
+| **Ibu Sari** (tetangga & pemilik warung) | 3 kali dalam 30 hari terakhir terdengar tawa keras pukul 23.30 dan 2 pagi gerobak warungnya terhalang motor parkir miring | "Penghuni kos sekarang nggak peduli lagi sama keluarga yang punya bayi dan lansia" | Ketenangan istirahat keluarga & rasa saling hormat bertetangga | Kunci pagar jam 22.00 dan nol aktivitas di teras sejak 21.30 |
+| **Pak Hendra** (Ketua RT) | Menerima 2 laporan resmi dari Ibu Sari & 1 keluhan pengangkut sampah pagi akibat motor memakan lebar gang | "Kalau nggak dibikin aturan jam malam + denda tegas, nanti merembet ke kos lain" | Ketertiban gang & aturan yang mudah diawasi | Berlakukan jam malam pagar terkunci 22.00 + denda pelanggaran |
+| **Mas Anto** (penjaga kos, tinggal di bawah) | Dialah yang dibangunkan pukul 23.30–01.00 tiap pagar digembok, dan dimarahi pagi hari kalau ada motor meluber | "Kalau saya tegur keras anak kos saya takut dianggap lancang, kalau diam saya dimarahi tetangga & Bu Maya" | Kelangsungan kerja, tidur cukup, tidak dijadikan "polisi" konflik | *(Diam di awal)* Minta aturan apa pun yang tidak membuat dia dibangunkan atau disalahkan dua pihak |
+| **Dito** (mahasiswa tingkat akhir/asisten lab) | 4 penghuni kos punya jadwal praktikum/kerja part-time yang baru pulang pukul 22.30–23.30; kamar 3×3 m pengap untuk kerja tugas | "Tetangga cuma cari-cari alasan buat bikin aturan kos kayak asrama ketat" | Akses pulang aman sesuai jadwal kerja & ruang bernapas yang layak | Tolak penguncian pagar jam 22.00; teras tetap boleh dipakai malam |
+| **Rian** (penghuni kos, hobi game) | Kamar Rian berjendela ke gang sebelah rumah Ibu Sari; ia sering *voice call* Discord pukul 23.00–00.00 dari dalam kamar | "Yang berisik pasti yang kumpul di teras, gua mah di dalem kamar aman" | Kebebasan hobi & relasi setelah kuliah | Bebas beraktivitas asal tidak pakai speaker di teras |
+
+**2. Tiga Frames yang Diuji Bersama:**
+
+1. **Frame Ketertiban & Pembatasan (awal dari Pak RT & Ibu Sari):** Fokus pada jam tutup pagar dan sanksi. Kelemahan: memukul rata kebutuhan kuliah/kerja Dito dan memaksa Mas Anto menjadi penjaga gerbang tengah malam.
+2. **Frame Hak Akses Penghuni (awal dari Dito & Rian):** Fokus pada hak penyewa kos untuk beraktivitas bebas. Kelemahan: mengabaikan gangguan nyata ke balita Ibu Sari dan gagal melihat bahwa suara dari jendela kamar juga menembus gang.
+3. **Frame Hidup Berdampingan & Pembagian Beban Praktis (*Shared Care*):** Bagaimana keluarga Ibu Sari bisa tidur tenang setelah pukul 22.00, akses gang pagi bersih, mahasiswa pulang malam tetap masuk aman, **dan** Mas Anto terlindungi dari beban konflik dua arah. Frame ke-3 ini paling membuka ruang deliberasi karena tidak menstigma satu kelompok sebagai pengganggu.
+
+**3. Lima Options dan Trade-Off yang Dibahas sebelum Kesepakatan:**
+
+1. **Opsi 1 — Kunci Gembok Pagar 22.00 + Larangan Total Teras:** Menyelesaikan kekhawatiran Ibu Sari, tapi memblokir akses 4 penghuni pulang lab & membebani Mas Anto bangun malam membukakan pagar.
+2. **Opsi 2 — Bebas 24 Jam, Cukup Larang Speaker Musik:** Melindungi akses mahasiswa, tetapi percakapan kelompok di teras dan suara jendela kamar tetap menembus rumah sebelah.
+3. **Opsi 3 — Kunci Mandiri Penghuni + Zona Tenang Teras (maks. 2 orang pelan setelah 22.00) + Tutup Jendela Sisi Gang saat Call Malam:** Penghuni pulang malam masuk sendiri tanpa membangunkan Mas Anto; sumber suara kamar Rian langsung tertangani; teras tetap bisa dipakai makan/ngobrol pelan maksimal berdua.
+4. **Opsi 4 — Sistem Denda Rp 50.000 oleh Penjaga Kos:** Tegas di atas kertas, tapi menempatkan Mas Anto dalam posisi kuasa yang timpang dan rawan konflik pribadi dengan penghuni.
+5. **Opsi 5 — Garis Batas Parkir Reflektif + Giliran Cek Parkir Penghuni 22.30 + Jalur Aduan ke Koordinator Kos (bukan ke Mas Anto) dalam Pilot 14 Hari:** Memindahkan tanggung jawab cek motor dan penerimaan keluhan warga kepada penghuni sendiri, melindungi posisi Mas Anto yang rentan.
+
+**4. Cuplikan Deliberasi (*Round-Robin* & Fakta Tersembunyi yang Mengubah Opsi):**
+
+Pada 20 menit pertama, perdebatan didominasi Pak Hendra ("harus kunci jam 10") dan Dito ("nggak masuk akal buat yang pulang lab"). Gua menghentikan perdebatan dua kutub tersebut dan menjalankan *round-robin* dengan aturan 2 menit tanpa menyela — dimulai dari pihak yang paling jarang terdengar: **Mas Anto** dan **Rian**.
+
+> **Gua:** "Pak Hendra dan Dito, dua kebutuhan kalian sama-sama jelas. Sebelum kita lanjut berdebat soal gembok, kita belum dengar dari Mas Anto yang tiap malam ada di bawah dan tiap pagi menghadapi gang, lalu dari penghuni kamar sisi kiri. Tanpa dipotong dulu ya — Mas Anto, yang paling berat dari situasi sebulan ini di posisi Mas apa?"
+>
+> **Mas Anto:** *(pelan, sempat melirik Pak RT)* "Sebenernya ya Pak, Bu... kalau pagar digembok jam 10, yang paling repot saya. Tiap malam digedor atau ditelepon jam 12 buat bukain pintu. Tapi kalau nggak dikunci terus motor meluber pagi-pagi, saya juga yang kena semprot tukang sampah dan Ibu Sari. Saya cuma minta jangan saya yang disuruh tegur-tegur keras anak kos, soalnya saya kerja di sini."
+>
+> **Ibu Sari:** "Loh, saya nggak nyangka Anto yang repot kalau digembok. Yang saya butuh sebenarnya cuma malam jangan ada gerombolan ketawa keras di teras — eh sama suara orang ngomong kenceng dari kamar atas sebelah jendela warung itu juga sering masuk ke kamar cucu saya jam 11 malam."
+>
+> **Rian:** *(kaget)* "Bentar Bu, kamar atas yang jendelanya menghadap warung itu kamar saya... Saya pikir suara dari kamar nggak tembus ke bawah soalnya saya pakai headset pas main."
+>
+> **Gua:** "Nah, ini fakta penting yang baru ketemu karena kita nggak saling serang: sebagian suara malam bukan dari anak pulang lab di teras, tapi dari jendela kamar sisi kiri yang kebuka pas pakai headset; dan kunci gembok jam 10 justru menyiksa Mas Anto. Kalau kita gabung **Opsi 3 dan Opsi 5** dalam uji coba 2 minggu tanpa gembok jam 10 dan tanpa denda dulu — kita tes hasilnya pakai data kejadian dua minggu, gimana?"
+
+**5. Sufficient Agreement, Dissent, Safeguards, Collective Action, dan Review Plan:**
+
+- **Sufficient Agreement (hasil suara 9 peserta forum 15 Nov):** **7 setuju** menjalankan paket pilot gabungan Opsi 3 + Opsi 5 selama 14 hari (16–29 November 2026); **1 abstain** (Bagas, jarang di kos malam); **1 specific dissent** dicatat utuh oleh **Pak Hendra (RT)** yang menilai aturan tanpa sanksi denda tetap rawan dilanggar ketika memasuki minggu UAS Desember nanti.
+- **Safeguards yang disepakati:**
+  1. Dilarang memotret warga, tamu, atau pelanggar untuk disebar di grup tanpa persetujuan.
+  2. Teguran pertama selalu bersifat personal dan sopan melalui koordinator kos (Omerio/Dito), bukan ketukan pintu keras atau teriakan di gang.
+  3. **Mas Anto** dibebaskan dari tugas menegur penghuni atau menanggung komplain parkir; jika ada gangguan, Ibu Sari langsung mengirim pesan ke kontak koordinator penghuni.
+  4. Panduan 4 poin ringkas ditempel jelas di balik pintu pagar (termasuk pengingat bagi tamu penghuni) dan dibagikan di grup WhatsApp kos.
+  5. Hak intervensi cepat: jika terjadi 2 kali gangguan berturut-turut dalam 3 malam, forum dapat memajukan evaluasi tanpa menunggu hari ke-14.
+- **Collective Action & Pengukuran Hasil Pilot 14 Hari (16–29 November 2026):**
+  - *16 Nov pagi:* Gua & Dito (dengan persetujuan WA Bu Maya) menempel selotip reflektif batas area parkir agar gang tetap muat dilalui gerobak pagi, plus menempel kartu aturan di pintu pagar; Rian rutin menutup jendela sisi gang setelah pukul 22.00 saat *voice call*.
+  - *16–29 Nov:* Empat penghuni pulang malam (Dito, Omerio, Rian, Nanda) bergiliran mengecek kerapihan motor pukul 22.30 di grup internal kos.
+  - *Hasil review 29 November 2026 (bersama Ibu Sari, Pak Hendra, Mas Anto, dan penghuni):* Keluhan motor menghalangi gang pagi turun dari 3 kejadian menjadi **0 kejadian** dalam 14 hari. Keluhan suara malam terjadi **1 kali** pada Sabtu 21 November pukul 22.40 (bukan penghuni rutin, melainkan dua tamu teman penghuni yang mengobrol di teras karena belum membaca kartu di pintu pagar — Ibu Sari mengirim pesan singkat ke gua, dan Dito turun mengingatkan secara sopan dalam 5 menit). Pada evaluasi 29 Nov, gua menyampaikan secara jujur bahwa hasil 14 hari di sampel satu gang kos ini menunjukkan arah positif namun belum menguji minggu puncak UAS di bulan Desember, sehingga aturan ditambah poin **"penghuni wajib memberi tahu tamu sebelum pukul 22.00"** dan akan direview ulang menjelang libur akhir semester.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Menolak mengategorikan warga menjadi dua kubu ("warga kolot vs anak kos bandel"). Rian dan Dito dipetakan terpisah meski sama-sama mahasiswa; Mas Anto dikenali sebagai aktor dengan kerentanan kerja yang berbeda dari Pak RT maupun Ibu Sari. |
+| Objective & state | Memisahkan secara ketat *fact* (3 kejadian motor, suara jam 23.30), *story* ("anak kos nggak peduli"), *value* (ketenangan keluarga vs akses kerja), dan *position* (gembok pagar 22.00). Tidak langsung memulai dengan voting, karena voting di menit awal akan membungkam posisi Mas Anto. |
+| Repertoire & language | Menguji 3 *frames* dan 5 *options* nyata. Menggunakan *round-robin* 2 menit tanpa interupsi, pemetaan visual di papan tulis kecil/kertas, serta batas ringkasan fasilitator <30 detik (memperbaiki kekurangan dari Minggu 11) sebelum menyerahkan giliran bicara. |
+| Response & adaptation | Fakta tak terduga dari Mas Anto (gembok jam 10 justru memaksa dia bangun malam) dan fakta dari Ibu Sari + Rian (suara berasal dari jendela kamar headset, bukan sekadar teras) langsung mematahkan dua posisi kaku awal dan melahirkan paket gabungan Opsi 3 + Opsi 5. Ketika insiden tamu muncul pada 21 November, sistem merespons dalam 5 menit lewat jalur komunikasi koordinator tanpa membebani Mas Anto dan menghasilkan adaptasi aturan tamu saat review 29 November. |
+| Agreement/action | Menghasilkan *sufficient agreement* (7 setuju, 1 abstain, 1 dissent Pak Hendra tercatat), 5 *safeguards* konkret yang melindungi pihak lemah & privasi, pembagian *collective action* nyata, dan hasil evaluasi terukur selama 14 hari dengan keterbukaan atas batas uji menjelang UAS. Keterbatasan otoritas: Bu Maya (pemilik kos) hanya dilibatkan lewat konfirmasi WhatsApp karena tinggal di luar kota, belum hadir dalam forum tatap muka. |
+| Relationship outcome | Relasi Ibu Sari dan penghuni membaik nyata: di minggu kedua, dua penghuni kembali berbelanja rutin di warung tanpa rasa canggung, dan saat insiden 21 November terjadi, komunikasi berlangsung tenang lewat pesan singkat alih-alih eskalasi emosi ke RT. |
+
+## Penggunaan AI
+
+AI (Claude) digunakan **hanya sesudah** forum warga 15 November dan review 29 November untuk **audit kelengkapan notulen** (memeriksa apakah ringkasan hasil yang gua tulis tidak sengaja menghapus *specific dissent* Pak Hendra atau kekhawatiran Mas Anto).
+- **Instruksi penting:** *"Periksa draf ringkasan forum dan evaluasi 14 hari yang sudah disamarkan ini. Pastikan suara minoritas, dissent Pak RT, serta batas sampel 14 hari tetap muncul dan tidak diperhalus menjadi klaim keberhasilan mutlak."*
+- **Output yang digunakan dan ditolak:** AI mengingatkan agar penyebutan penurunan keluhan dari "3 kali menjadi 0/1 kali" disertai catatan bahwa periode uji baru 14 hari sebelum minggu ujian (bukan klaim permanen). Gua menerima pengingat kehati-hatian klaim tersebut. Gua **menolak** menggunakan AI sebelum forum untuk membuat argumen persuasif bagi Pak RT atau mensimulasikan suara Ibu Sari/Mas Anto — karena dalam komunikasi komunitas, **simulasi AI tidak boleh menggantikan mendengarkan langsung suara warga yang hidup di tempat itu**.
+- **Pemeriksaan accuracy, privacy, dan authority:** Semua nama tokoh di halaman ini disamarkan/inisialisasi, alamat gang spesifik tidak diunggah ke AI, transkrip mentah tidak dikirim ke AI, dan seluruh persetujuan/keputusan lahir 100% dari warga yang hadir ditambah konfirmasi pemilik kos (Bu Maya).
+- **Yang tetap dipelajari sebagai manusia:** Menciptakan rasa aman bagi pekerja dengan posisi kuasa rendah (Mas Anto) untuk berani berbicara jujur di hadapan Ketua RT, menahan ego saat fakta tak terduga muncul, serta menjaga kejujuran ukuran sampel tanpa membanggakan hasil sementara secara berlebihan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Catatan observer Fajar (penghuni kos yang hadir 15 November): *"Aturan giliran 2 menit tanpa menyela dan cara lo merangkum singkat di bawah setengah menit bikin Pak RT nggak jadi mendominasi. Begitu Mas Anto berani ngomong soal gembok jam 10, arah diskusi langsung berbalik jadi cari solusi bareng, bukan debat salah-benaran."* Sementara Pak Hendra pada review 29 November mengakui: *"Buat dua minggu ini tertib tanpa denda ternyata bisa jalan, tapi gua tetep pegang catatan kita cek lagi pas minggu UAS nanti."*
+
+**Adaptation/replay:** Mengadopsi masukan insiden tamu pada 21 November ke dalam kartu aturan pintu pagar (*"tamu wajib diingatkan soal zona tenang sebelum 22.00 oleh penghuni yang mengundang"*), dan menetapkan jadwal pemeriksaan singkat kedua pada minggu pertama UAS Desember untuk menguji apakah sistem bertahan saat tekanan akademik meningkat.
+
+**Next practice:** Mempertahankan prinsip *"persons before factions, facts before attacks, options before voting, safeguards before action"* untuk tantangan komunikasi publik berskala lebih luas di Minggu 13 (*Communicating with the World*).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 6 warga/penghuni sebagai *persons* unik (bukan dua kubu); melindungi suara Mas Anto yang berkuasa rendah agar aman berbicara di hadapan Ketua RT |
+| Objective & State | 4 | Memisahkan *fact, story, value, dan position* secara jelas; menguji 3 *frames* termasuk *shared care* tanpa mendistorsi kepentingan pihak mana pun |
+| Repertoire, Language & AI | 4 | Menggunakan *round-robin*, membandingkan 5 opsi, menjaga ringkasan fasilitator <30 detik (memperbaiki feedback Minggu 11), serta menjaga batas ketat AI (tidak mensimulasikan suara komunitas) |
+| Response & Adaptation | 4 | Fakta dari Mas Anto (beban gembok) & Rian (jendela headset) langsung mengubah arah solusi; insiden tamu 21 Nov segera menghasilkan revisi aturan di review 29 Nov |
+| Agreement, Action & Relationship | 3 | Sufficient agreement (7-1-1), 5 safeguards, collective action garis parkir + piket 22.30, dan hasil 14 hari terdokumentasi jujur; skor 3 karena pemilik kos (Bu Maya) baru mengonfirmasi via WhatsApp tanpa hadir langsung dalam deliberasi untuk komitmen jangka panjang |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

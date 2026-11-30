@@ -1,10 +1,10 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Target map dan attention pitch ke Kadiv Game Design GIM ITB tentang drop-off member baru - koreksi scope angka dan kesepakatan cek data divisi."
 categories: [TAIDA, Attention]
 ---
 
@@ -22,4 +22,95 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Senin, 28 September 2026, pukul 16.30–16.55 WIB. Obrolan tatap muka singkat di selasar Labtek V ITB tepat setelah rapat rutin divisi GIM (Game Innovation and Making) ITB. Di sekitar kami ada Dimas (rekan trainer game design) yang ikut mendengarkan dan nanti memberi catatan observer.
+
+**Persons dan relationship:** Gua (anggota aktif angkatan 2025, trainer game design di GIM ITB) dan Tari (Kadiv Game Design angkatan 2024). Hubungan kami kolaboratif secara fungsional: gua sering berkoordinasi soal materi pelatihan teknis divisi dengan Tari, tapi gua bukan pengurus inti organisasi dan belum pernah membawa usulan perubahan alur kerja divisi ke dia.
+
+**Objective dan initial state:** Menindaklanjuti *shared problem statement* hasil discovery interview bersama Kak Dani di Minggu 5 (pendaftar audisi GIM sekitar ~80 orang namun yang aktif setelah dua bulan tersisa ~20-an karena ketiadaan struktur onboarding dan peta ekspektasi). State awal Tari: tahu timnya sering kekurangan orang di tengah proyek, tapi menganggap hal itu sebagai "seleksi alam biasa" dan belum mengaitkannya dengan fase dua bulan pertama member baru. Objective gua: **bukan** langsung mengajukan program onboarding, melainkan memilih satu target paling tepat dan mendapatkan pengakuan eksplisit bahwa masalah drop-off di dua bulan pertama relevan bagi divisinya — plus kesepakatan awal memverifikasi data lokal divisi.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh catatan target map, draf pitch, transkrip rekonstruksi percakapan, dan catatan observer ditulis malam hari yang sama (28 September pukul 20.15 WIB) dari catatan singkat di HP segera setelah sesi. Kontribusi gua: memetakan empat target lintas peran, memilih target awal berdasarkan *pain* dan *influence*, menyampaikan attention pitch berbasis data Minggu 5 dengan batas sampelnya, serta mengadaptasi objective setelah koreksi Tari.
+
+**1. Target map sebelum percakapan (masalah drop-off member baru GIM ITB):**
+
+| Person / Character | Relevance & dampak yang dialami | Pengaruh | Authority | Current TAIDA state |
+|---|---|---|---|---|
+| **Tari** (Kadiv Game Design, angkatan 2024) — koordinator proyek divisi | Mengalami langsung proyek terhambat saat anggota baru tiba-tiba pasif di bulan ke-2 | Tinggi di operasional divisi | Dapat membuka data keaktifan divisi & menguji coba perbaikan di Game Design, belum berwenang mengubah SOP lintas divisi | **Target / Problem aware parsial** (rasakan kurang tenaga, belum lihat akar masalah onboarding) |
+| **Bima** (Kadiv HR/Internal, angkatan 2024) — pengelola administrasi anggota | Mengelola data audisi dan absensi umum, namun tidak merasakan langsung beban teknis di tim proyek | Sedang–tinggi | Menyetujui perubahan alur resmi pasca-audisi lintas divisi | **Target / Defensive gap** (cenderung merasa tugas HR selesai setelah pengumuman penerimaan) |
+| **Naufal** (Ketua Umum GIM, angkatan 2023) — pengambil kebijakan UKM | Menjaga citra dan keberlanjutan UKM secara makro, tapi fokus saat ini ke relasi eksternal & event besar | Tinggi | Final approval kebijakan dan anggaran UKM | **Unaware / Netral** (menganggap penurunan keaktifan sebagai seleksi komitmen normal) |
+| **Rafi** (Member baru angkatan 2026) — pendatang baru pasca-audisi | Mengalami langsung kebingungan minggu awal saat masuk Discord & repo tim | Rendah secara struktural | Dapat memilih bertahan aktif atau berhenti datang | **Problem aware personal** (belum punya ruang menyuarakan kebingungan ke pengurus) |
+
+**Alasan memilih satu target awal (Tari, bukan Naufal atau Bima):** Gua sengaja tidak langsung menghadap Ketua Umum (Naufal) atau Kadiv HR (Bima). Kalau gua langsung ke Bima tanpa bukti operasional dari divisi, isu ini mudah terbaca sebagai kritik atas kinerja rekrutmen HR; kalau langsung ke Naufal, isunya masih terlalu abstrak karena gua belum punya data semester ini. Tari berada di posisi terbaik untuk fase *Target → Attention*: ia menanggung langsung dampaknya di proyek nyata, punya kepercayaan kerja awal dengan gua sebagai trainer, dan punya akses terhadap realitas anggota baru di divisinya.
+
+**2. Attention pitch (disampaikan ~35 detik, problem-oriented):**
+
+> **Gua:** "Tar, gua lagi ngecek catatan obrolan sama Kak Dani kemarin soal pola anggota baru GIM. Dari tiga angkatan terakhir yang pernah dia pegang, pendaftar audisi bisa hampir 80 orang, tapi yang masih aktif setelah dua bulan tinggal sekitar 20-an — dan efeknya divisi sering keteteran tenaga pas masuk tengah proyek. Gua belum berani simpulin angka itu kejadian persis di batch kita sekarang karena gua belum ngecek log absensi semester ini. Dari pengamatan lo pegang tim Game Design bulan ini, pola anak baru ngilang di satu-dua bulan pertama gara-gara bingung mulai dari mana itu kejadian di tim lo juga nggak?"
+
+**3. Rekonstruksi respons aktual dan adaptasi:**
+
+> **Tari:** "Eh bentar, angka 80 jadi 20 itu se-UKM kan ya? Kalau di Game Design doang sih rasanya nggak seekstrem itu, paling sekitar sepertiga sampai setengahnya aja yang tiba-tiba pasif. Tapi kalau soal 'bingung mulai dari mana' — jujur minggu lalu dua anak baru yang gua masukin ke tim prototipe mendadak nggak muncul di voice Discord. Pas gua chat personal, mereka bilang takut salah ubah file dan nggak ngerti task awalnya."
+>
+> **Gua:** "Valid banget koreksinya, Tar. Angka 80 jadi 20 itu memang data historis se-UKM dari Kak Dani, bukan angka khusus Game Design tahun ini — salah gua kalau tadi belum langsung ngejelasin batasnya di awal. Gua nggak mau bawa asumsi lama tanpa cek kondisi sekarang. Boleh nggak minggu ini gua bantu rekap status keaktifan anggota baru khusus di Game Design selama sebulan terakhir, plus tanya santai 3–4 orang yang mulai jarang nongol, biar kita punya gambaran akurat dulu sebelum bahas solusi apa pun?"
+>
+> **Tari:** "Boleh sih, gua juga penasaran kenapa dua anak kemarin bisa takut ngerusak file padahal baru task kecil. Nanti gua share daftar 12 anak baru yang masuk Game Design, tapi gua minta tolong kalau nge-chat mereka jangan kesannya kayak sidak atau diinterogasi ya."
+>
+> **Gua:** "Siap, gua bakal tanya sebagai sesama anggota/trainer yang pengen tahu kendala awal mereka, bukan evaluasi keaktifan. Hasil rekapnya gua kasih ke lo Senin depan."
+
+**4. Perubahan Target Map / State sesudah percakapan:**
+
+- **State Tari sebelum pitch:** *Problem aware parsial* (tahu tenaga kurang, tidak menghubungkan dengan kebingungan awal).
+- **State Tari sesudah pitch:** **Attention tercapai (dengan koreksi scope)** — Tari mengoreksi generalisasi angka se-UKM menjadi estimasi lokal divisinya, namun *mengonfirmasi relevansi masalah* lewat kasus dua anak baru minggu lalu yang takut merusak file dan bingung task awal. Belum masuk *Interest* karena ia belum meminta mekanisme solusi.
+- **Observer note (Dimas, trainer Game Design, via WhatsApp pukul 17.30):** *"Pembukaan lo oke, nggak kerasa sok tahu karena lo bilang 'belum berani simpulin'. Tapi pas awal nyebut 80 jadi 20, muka Tari sempet agak mengernyit kayak mau defend divisinya sebelum dia sadar itu angka se-UKM. Lain kali langsung sebut 'angka se-UKM' dari kalimat pertama."*
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Tari dipetakan sebagai praktisi operasional yang berorientasi pada kelancaran proyek divisi, bukan sekadar "audiens pengurus". Gua mempertimbangkan relasi kuasa: sebagai trainer yang bukan pengurus inti, pendekatan kolaboratif ("bantu rekap") jauh lebih selaras dibanding datang dengan tuntutan kebijakan. |
+| Objective & state | Objective dijaga ketat hanya pada Base 1 (*Target → Attention*). Saat Tari mengoreksi angka 80→20, gua tidak memaksa membela angka tersebut; justru menggeser objective ke penyepakatan pengumpulan data lokal divisi agar tidak berpindah ke solusi secara prematur. |
+| Repertoire & language | Menggunakan formula *problem-oriented attention pitch*: menyertakan sumber evidence (catatan Kak Dani), batas klaim ("belum cek log absensi semester ini"), dan ditutup pertanyaan verifikasi pengalaman nyata Tari. Bahasa non-akademis dan setara ("pengalaman lo pegang tim"). Namun, penandaan cakupan data historis se-UKM terlambat muncul di kalimat pertama pitch sehingga memicu koreksi kecil. |
+| Response & adaptation | Sinyal Attention terbaca jelas: Tari bukan mengiyakan secara pasif, melainkan mengoreksi skala angka ("sepertiga sampai setengah") dan menambahkan bukti baru (dua anak takut merusak file). Gua merespons koreksi itu dengan mengakuinya langsung, lalu menyesuaikan langkah menjadi pengecekan 12 anggota baru dengan batas cara bertanya yang diminta Tari (tidak seperti sidak). |
+| Agreement/action | Micro-agreement eksplisit tercapai: Tari memberikan daftar 12 member baru Game Design; gua merekap keaktifan dan menghubungi 3–4 member pasif secara santai dengan hasil diserahkan Senin depan (5 Oktober). Masih berupa kesepakatan verifikasi data awal, belum mencakup lintas divisi. |
+| Relationship outcome | Relasi kerja dengan Tari menguat — dari sekadar koordinasi materi trainer menjadi mitra pengamatan masalah divisi. Permintaan batas privacy/etika komunikasi ("jangan seperti sidak") dihormati secara eksplisit. |
+
+## Penggunaan AI
+
+AI (Claude) digunakan **sebelum** percakapan untuk menguji dua draf *attention pitch* gua terhadap kriteria Minggu 6.
+- **Instruksi penting:** *"Periksa apakah draf pitch 30 detik ini masih menyelipkan solusi (feature-first) atau membesar-besarkan masalah tanpa bukti. Jangan ubah fakta angka dari Minggu 5."*
+- **Output yang digunakan & ditolak:** AI menandai kalimat draf pertama gua (*"kalau dibiarkan terus, divisi bakal gagal rilis game semester ini"*) sebagai asumsi tanpa bukti yang bisa membuat Kadiv defensif, sehingga kalimat itu gua hapus. Gua juga **menolak** saran AI yang menambahkan kalimat pembuka dramatis (*"GIM sedang mengalami krisis kaderisasi"*), karena tidak didukung data semester berjalan dan bukan gaya bicara gua dengan Tari.
+- **Pemeriksaan accuracy, privacy, dan authority:** Angka ~80 dan ~20 diverifikasi terhadap catatan wawancara Minggu 5; nama asli member baru tidak pernah dimasukkan ke prompt AI; keputusan siapa target utama dan ruang lingkup cek data tetap gua tentukan dan sepakati langsung bersama Tari.
+- **Yang tetap dipelajari sebagai manusia:** Menangkap mikro-ekspresi (Tari agak mengernyit saat mendengar angka 80→20) dan membaca kapan harus mengakui ketidakjelasan cakupan secara spontan di tengah percakapan tatap muka.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Observer (Dimas) mencatat bahwa penyebutan angka "80 jadi 20" tanpa label eksplisit *"se-UKM"* di awal membuat Tari sempat terlihat defensif sejenak sebelum ia mengoreksi sendiri. Sementara Tari memberi syarat cara interaksi ke member baru agar tidak terasa seperti interogasi.
+
+**Adaptation/replay:** Gua merevisi catatan draf pitch untuk pertemuan dengan pihak lain ke depan agar selalu menyebut cakupan populasi data pada frasa pertama (*"angka se-UKM dari tiga angkatan lalu..."*). Untuk tindak lanjut ke member baru, gua menyiapkan 2 pertanyaan non-evaluatif (*"Kendala teknis apa yang paling bikin bingung pas baru join Discord?"* dan *"Task awal kayak apa yang paling aman buat dicoba pertama kali?"*) dan mengirimnya ke Tari lebih dulu sebelum menghubungi member.
+
+**Next practice:** Menyampaikan batasan cakupan (*scope*) dan keterbatasan evidence tepat di kalimat pembuka sebelum target perlu mengoreksinya, lalu menguji jembatan dari Attention menuju **Interest** pada sesi berikutnya bersama Tari.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Target map membandingkan 4 person berdasar *pain*, pengaruh, authority, dan TAIDA state; memilih Tari atas Naufal/Bima dengan alasan strategis jelas |
+| Objective & State | 4 | Objective bertahan di Base 1 (tidak loncat ke solusi); state Tari dinilai akurat dari koreksi angka + bukti dua anak baru (Attention, belum Interest) |
+| Repertoire, Language & AI | 3 | Pitch ringkas dengan batas evidence dan pertanyaan verifikasi, AI dipakai terukur untuk mengaudit klaim; namun penandaan cakupan angka "se-UKM" kurang tegas di kalimat awal sehingga sempat memicu kerutan Tari |
+| Response & Adaptation | 4 | Mengakui koreksi Tari tanpa defensif dan langsung menyesuaikan objective menjadi rekap 12 anak baru + komunikasi non-interogatif |
+| Agreement, Action & Relationship | 3 | Micro-agreement (daftar 12 member + laporan Senin depan + batas gaya bertanya) jelas dan menjaga trust, namun masih terbatas di level cek data satu divisi |
+
+**Total:** 18 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

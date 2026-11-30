@@ -1,10 +1,10 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Menutup desire-action gap program Starter Quest bersama HR dan PIC proyek GIM ITB - menghormati penolakan label resmi dan menyepakati micro-pilot eksplisit."
 categories: [TAIDA, Action]
 ---
 
@@ -22,4 +22,105 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Selasa, 27 Oktober 2026, pukul 18.45–19.25 WIB (koordinasi langsung di ruang sekretariat GIM ITB + thread Discord pengurus pada 28–29 Oktober) dan bukti eksekusi awal hingga Minggu, 1 November 2026.
+
+**Persons dan relationship:** Gua (trainer game design, inisiator konsep), Tari (Kadiv Game Design — sudah berada di state *Desire*), Bima (Kadiv HR/Internal angkatan 2024 — memegang otoritas komunikasi resmi ke seluruh member baru hasil audisi), Yoga (PIC proyek aktif di Game Design — penjaga stabilitas repo utama), dan Dimas (rekan trainer). Hubungan gua dengan Bima dan Yoga lebih formal-struktural dibanding dengan Tari; sebelumnya Bima sempat memiliki asumsi defensif bahwa isu retensi adalah kritik atas kinerja HR.
+
+**Objective dan initial state:** Lima hari setelah Minggu 9, meskipun Tari sudah menginginkan outcome kejelasan kesiapan member (*Desire*), **belum ada satu pun langkah eksekusi yang berjalan** (*desire–action gap*). Tari berkata: *"Iya nanti kita jalanin kalau udah sempet koordinasi."* Objective gua: memetakan hambatan nyata (*affordability* dan *authority*), membahas opsi beserta *trade-off* tanpa mendesak atau melangkahi wewenang Bima/Yoga, menghormati penolakan bila ada batas yang ditetapkan, serta mengubah niat (*intention*) menjadi *micro-agreement* operasional yang langsung menghasilkan bukti tindakan nyata.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh dokumen peta barrier/authority, catatan negosiasi opsi, isi kesepakatan final dari thread Discord `#pengurus-internal`, revisi pesan DM pasca-feedback Bima, dan log respons peserta per 1 November didokumentasikan langsung di bawah ini. Kontribusi gua: memetakan tujuh dimensi affordability & authority sebelum rapat, menyusun 3 opsi bertingkat, menampung penolakan Bima tanpa memaksa, merumuskan detail owner/deadline/stop rule, dan mengeksekusi kontak awal ke 5 member.
+
+**1. Barrier dan Authority Map (mengidentifikasi Desire–Action Gap):**
+
+| Dimensi / Barrier | Situasi aktual (fakta vs asumsi awal) | Pemegang Authority | Keputusan yang dibutuhkan |
+|---|---|---|---|
+| **Time** | Minggu akhir Oktober bertepatan dengan kuis & tugas besar tengah semester; trainer & Tari maksimal punya waktu 2–3 jam/minggu | Omerio, Dimas, Tari | Pembatasan durasi check-in (maks. 10 menit/orang) & jumlah peserta |
+| **Effort & Capability** | Member baru yang masih bingung Git akan menyerah jika langsung disuruh setup *game engine* & branch lokal berat | Omerio & Tari | Desain pemanasan berbasis dokumen/sketsa ringan di Notion dulu, bukan wajib instal engine |
+| **Money** | Rp 0 (pakai Notion, Discord, GitHub gratis); biaya sebenarnya adalah *opportunity cost* waktu trainer | — | Menjaga skala tetap kecil agar tidak memakan waktu kuliah trainer |
+| **Change & Organizational Risk** | Bima (HR) khawatir jika satu divisi membuat "program onboarding resmi GIM", divisi lain bingung standar mana yang berlaku | **Bima (Kadiv HR)** | Menentukan izin kontak member baru & batasan nama/label kegiatan |
+| **Technical Integrity Risk** | Yoga (PIC proyek aktif) tidak mau member yang baru coba pemanasan langsung punya akses *push* ke repo proyek utama | **Yoga (PIC Proyek)** | Penetapan batas teknis bahwa akses repo utama hanya dibuka setelah verifikasi Tari |
+
+*Kekeliruan awal yang gua sadari:* Di Minggu 9 gua sempat mengira persetujuan Tari sudah cukup untuk memulai pilot. Ternyata secara otoritas, Tari tidak memegang izin publikasi ke data kontak member baru di bawah HR maupun pengelolaan langsung repo milik tim proyek Yoga.
+
+**2. Options dan Trade-Off yang Dinegosiasikan:**
+
+1. **Opsi A — Onboarding Resmi Serentak 4 Divisi:** Data menyeluruh lintas UKM, namun butuh SOP terpusat HR, persetujuan Ketua Umum Naufal, dan koordinasi 4 Kadiv di tengah minggu kuis (risiko gagal & konflik SOP tinggi).
+2. **Opsi B — Micro-Pilot 14 Hari Internal Game Design (5 Member Pasif, Format Notion + Opsi Playtesting):** *Effort* rendah, risiko terhadap proyek utama nol karena terisolasi dari repo Yoga, cukup memerlukan persetujuan izin kontak & label dari Bima serta kesediaan jadwal Dimas.
+3. **Opsi C — Tunda hingga Kepengurusan Baru (Semester Depan):** Risiko saat ini nol, tetapi momentum membantu batch member baru tahun ini yang masih bisa diselamatkan akan hilang.
+
+**3. Cuplikan negosiasi batas ("Tidak" yang dihormati) dan penajaman agreement (27–29 Oktober):**
+
+> **Bima (HR):** "Kalau kalian mau nyoba ke anak Game Design, gua nggak masalah — tapi gua bilang **tidak** dulu kalau dikasih nama 'Program Onboarding Resmi GIM'. Divisi Programming sama Art belum punya sistem begini, nanti anak baru di grup besar bingung kenapa cuma Game Design yang disuruh begini."
+>
+> **Gua:** "Diterima penuh, Bim. Gua hormati batas itu — nggak ada klaim nama program resmi GIM dan nggak diumumkan di kanal umum UKM. Jadi cukup disebut 'Sesi Pemanasan Santai Divisi Game Design' dan kontaknya lewat DM personal ke 5 anak yang sudah terdaftar di Game Design aja. Dari sisi HR, ada lagi syarat teks pengantarnya biar nggak tumpang tindih sama info HR?"
+>
+> **Bima:** "Coba kirim dulu draft chat-nya ke gua sebelum dikirim ke anak baru. Dan jangan pakai nada kayak surat peringatan keaktifan."
+>
+> **Yoga (PIC Proyek):** "Dari sisi proyek, gua aman selama sebelum tanggal 11 November belum ada yang lo masukin ke repo utama tanpa konfirmasi kesiapan dari Tari dulu."
+
+**4. Explicit Operational Agreement (disepakati di thread Discord 28 Oktober 2026):**
+
+- **Scope:** Micro-pilot "Sesi Pemanasan Santai Divisi Game Design" selama 14 hari (29 Okt – 11 Nov 2026) khusus untuk 5 member baru Game Design yang sedang pasif/ragu.
+- **Owner & pembagian kerja:** Omerio (menyiapkan 1 halaman panduan + opsi playtesting di Notion, menghubungi 5 member via DM, mendampingi 3 peserta); Dimas (mendampingi 2 peserta untuk check-in 10 menit); Tari (meninjau hasil pemanasan tanpa skor dan menentukan kesiapan masuk sprint berikutnya); Bima (meninjau teks DM pengantar sebelum kirim); Yoga (menjaga batas repo proyek utama tetap terpisah).
+- **Deadline:** Draft Notion & teks DM selesai **Rabu, 28 Okt pukul 20.00 WIB**; review & go/no-go oleh Bima & Tari **Kamis, 29 Okt pukul 12.00 WIB**; DM undangan dikirim **Kamis malam, 29 Okt pukul 19.30 WIB**.
+- **Stop rule:** Jika hingga **Rabu, 4 November (hari ke-7)** kurang dari 2 peserta merespons, atau salah satu trainer kewalahan karena tugas kuliah, pilot dihentikan dan diganti menjadi satu sesi Q&A santai berdurasi 30 menit tanpa tugas lanjutan.
+- **Review point:** **Rabu, 11 November 2026 pukul 19.00 WIB** bersama Tari, Bima, dan pihak divisi lain bila relevan.
+
+**5. Bukti Action Nyata (bukan sekadar niat, per 29 Oktober – 1 November 2026):**
+
+- **Revisi draft DM setelah review Bima (29 Okt pukul 10.40 WIB):** Draf awal gua menulis *"Halo, menindaklanjuti evaluasi keaktifan bulan pertama, kamu masuk daftar yang belum aktif di proyek dan diajak mengikuti sesi pemanasan..."*. Bima berkomentar di thread: *"Kata 'evaluasi keaktifan' dan 'masuk daftar' kesannya nakut-nakutin, kayak mau di-kick."* Gua mengubah total menjadi: *"Halo [Nama], gua Omerio dari trainer Game Design. Kemarin sempet denger beberapa temen baru masih bingung mulai dari task mana atau lagi padet kuliah. Kalau lagi luang, minggu ini ada sesi pemanasan santai tanpa penilaian (bisa pilih sketsa kecil atau bantu playtesting ringan). Kabarin aja kalau tertarik ikut atau lagi sibuk kuliah ya!"*
+- **Eksekusi 29 Okt – 1 Nov:** Setelah Bima memberi acc ("Nah ini jauh lebih aman"), 5 DM terkirim pada 29 Okt malam. Per Minggu 1 November pukul 21.00 WIB: **4 dari 5 member sudah membalas** (3 memilih slot check-in di Notion; 1 orang menyampaikan jujur sedang fokus perbaikan nilai UTS sehingga memilih tidak ikut dulu — direspons dengan menghormati pilihannya tanpa tekanan).
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Membedakan pemegang otoritas secara cermat: Tari sebagai pemilik kebutuhan teknis divisi, Bima sebagai penjaga standar komunikasi HR lintas divisi, Yoga sebagai penjaga stabilitas repo, dan trainer sebagai pelaksana lapangan. Tidak mengasumsikan satu "ya" dari Tari berlaku untuk semua wewenang. |
+| Objective & state | Mengidentifikasi mengapa *Desire* Tari selama 5 hari belum berubah menjadi tindakan (*intention ≠ commitment*). Memetakan 7 aspek affordability (waktu kuliah, hambatan instalasi engine, risiko konflik HR, risiko repo) sehingga solusi diperkecil ke *micro-agreement* 5 peserta yang benar-benar feasible. |
+| Repertoire & language | Mengubah bahasa komitmen kabur ("nanti kita kabarin anak baru") menjadi struktur *owner–action–deadline–stop rule–review*. Namun, pada draf awal pesan outreach ke member baru, pilihan kata gua masih berbau evaluatif-birokratis ("evaluasi keaktifan", "masuk daftar") sebelum akhirnya dikoreksi Bima. |
+| Response & adaptation | Saat Bima menolak label "Program Onboarding Resmi GIM", gua tidak membujuk atau mencari celah lewat Ketua Umum; penolakan itu dihormati langsung sebagai batas yang sah dan dijadikan dasar revisi scope kegiatan serta peninjauan ulang teks DM. |
+| Agreement/action | Agreement memenuhi seluruh unsur operasional (scope, owner eksplisit hingga pembagian 3 vs 2 peserta antara gua dan Dimas, deadline, stop rule hari ke-7, dan tanggal review 11 November) serta langsung menghasilkan bukti tindakan terukur (revisi DM + 5 DM terkirim + 4 balasan terverifikasi per 1 Nov). |
+| Relationship outcome | Ketegangan potensial dengan HR berhasil dicegah sebelum terjadi; Bima justru mengapresiasi sikap kooperatif dan menyetujui teks akhir DM. Di sisi member baru, 1 peserta yang menolak ikut karena UTS merasa aman menyampaikannya secara jujur alih-alih menghilang diam-diam. |
+
+## Penggunaan AI
+
+AI (Claude) digunakan **setelah** rapat kesepakatan awal (28 Oktober) untuk melakukan **AI agreement review** terhadap draf notulen kesepakatan yang gua tulis.
+- **Instruksi penting:** *"Periksa draf kesepakatan pilot ini. Pisahkan kalimat mana yang masih berupa wish atau intention kabur versus agreement operasional. Tandai bagian yang belum menyebut owner, deadline, dependency, authority, atau stop rule."*
+- **Output yang digunakan, diubah, dan ditolak:** AI menandai satu kalimat draf gua (*"Trainer akan membantu mendampingi peserta selama dua minggu kalau ada yang bingung"*) sebagai komitmen ambigu karena tidak menyebut siapa mendampingi berapa orang dan kapan waktunya. Gua memperbaikinya menjadi pembagian konkret: Omerio pegang 3 peserta, Dimas pegang 2 peserta, dengan deadline template Rabu 28 Okt. Sebaliknya, AI **tidak** digunakan untuk menulis teks DM personal ke 5 member baru maupun mengevaluasi kelayakan penolakan Bima — penulisan pesan personal dikerjakan manusia agar tetap wajar dan tulus.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tidak ada nama atau identitas asli ke-5 member yang dikirimkan ke AI; seluruh jadwal (28–29 Okt, 4 Nov, 11 Nov) diverifikasi langsung terhadap kalender akademik & kesanggupan manusia di Discord; AI hanya bertindak sebagai pemeriksa kelengkapan struktur kesepakatan, bukan pengambil keputusan.
+- **Yang tetap dipelajari sebagai manusia:** Kepekaan menangkap bahwa kata "evaluasi" di mata mahasiswa baru terasa seperti ancaman (pelajaran dari feedback Bima), dan kemampuan menahan ego ketika kata "tidak" muncul dari pemegang otoritas lain.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Bima (HR) memberi dua catatan penting: koreksi langsung pada nada draf DM (*"kata 'evaluasi keaktifan' kesannya nakut-nakutin"*) dan konfirmasi setelah revisi (*"Nah ini jauh lebih aman, makasih udah hormatin batas supaya nggak bawa nama program resmi dulu"*).
+
+**Adaptation/replay:** Mengganti seluruh kosakata evaluatif dalam komunikasi ke member baru menjadi bahasa undangan opsional yang memberi ruang untuk menolak secara aman — terbukti dari 1 peserta yang langsung jujur soal beban UTS tanpa rasa sungkan.
+
+**Next practice:** Mempersiapkan sesi review pada **11 November 2026** sebagai *multi-person negotiation* apabila hasil micro-pilot ini menarik perhatian Ketua Umum (Naufal) dan divisi lain dengan constraint yang berbeda-beda (seperti Divisi Programming yang kekurangan trainer).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peta authority & barrier memisahkan peran Tari (kebutuhan divisi), Bima (komunikasi HR), Yoga (repo proyek), dan Dimas (kapasitas trainer) secara tepat |
+| Objective & State | 4 | Menemukan *desire–action gap* melalui 7 unsur affordability; membedakan *wish* ("nanti kita jalanin") dari *explicit agreement* dengan stop rule |
+| Repertoire, Language & AI | 3 | Agreement sangat operasional dan audit AI berhasil menutup ambiguitas owner; namun draf pertama teks DM ke member baru masih memakai bahasa kaku/evaluatif sampai dikoreksi oleh Bima |
+| Response & Adaptation | 4 | Menghormati kata "tidak" dari Bima atas label resmi UKM tanpa memaksa, sekaligus merevisi total nada pesan undangan sesuai feedback |
+| Agreement, Action & Relationship | 4 | Agreement lengkap (scope, owner, deadline, stop rule, review 11 Nov) plus bukti eksekusi nyata (revisi teks, 5 DM terkirim, 4 respons jujur termasuk 1 penolakan terhormat) |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
