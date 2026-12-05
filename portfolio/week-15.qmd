@@ -1,10 +1,10 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
+description: "Capstone penutupan masa transisi GIM ITB: closed-loop adaptation menghentikan dorongan SOP permanen, memindahkan ownership ke struktur divisi, replay 3 menit, dan refleksi satu semester."
 categories: [Assessment, Capstone]
 ---
 
@@ -22,4 +22,128 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Jumat, 4 Desember 2026, pukul 19.30–21.00 WIB (rapat evaluasi penutupan masa transisi onboarding GIM ITB via Discord Voice Channel, dimajukan dari jadwal awal karena minggu depan masuk periode akhir UAS), dilanjutkan sesi *replay* 3 menit bersama observer dan Tari pada Sabtu pagi, 5 Desember 2026 pukul 09.15 WIB. Dimas (rekan trainer) hadir sebagai observer khusus yang mencatat enam indikator performa.
+
+**Persons dan relationship:** Gua berperan sebagai **fasilitator rapat dan outgoing trainer coordinator** (bukan pemegang otoritas pengurus harian atau pemilik permanen program). Peserta rapat meliputi seluruh stakeholder utama perjalanan Minggu 5–14: **Naufal** (Ketua Umum 2023 yang akan demisioner pada Musyawarah Anggota Desember), **Bima** (Kadiv HR 2024), **Tari** (Kadiv Game Design 2024), **Rendra** (Kadiv Programming 2024), dan **Rafi** (perwakilan member baru 2026). Hubungan kerja telah terbangun sejak September–November, termasuk riwayat ketegangan kewenangan di Minggu 10–11 yang menuntut keseimbangan antara hasil aksi dan kapasitas relasi menuju kepengurusan 2027.
+
+**Objective dan initial state:** Data agregat selama empat minggu masa transisi (12 Nov – 4 Des) masih berskala kecil dan tanpa kelompok pembanding: di Game Design + Art terdapat 9 peserta pemanasan opsional (6 selesai berlatih dan masuk persiapan sprint, 2 pindah ke peran event/dokumentasi dengan komunikasi terbuka, 1 — anggota M — memilih *hiatus* karena UAS); di Programming, 7 orang mengikuti *Repo Q&A* (live + video), tetapi 2 orang yang hanya menonton rekaman tetap macet saat membuat *pull request* pertama. Sementara itu, Bima mengeluhkan keterlambatan pengisian sheet tracking oleh trainer. Objective gua: memfasilitasi keputusan kolektif berbasis bukti nyata — lanjut, ubah, atau hentikan — disertai kejelasan *ownership* serta *handover* peran gua, sambil menjaga *dissent* dan relasi antar-divisi.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh peta stakeholder & rencana awal, ringkasan data + transkrip titik balik adaptasi 4 Desember, catatan 6 poin observer Dimas, hasil *replay* 5 Desember, kesepakatan final + *specific disagreement*, serta kritik AI dan refleksi semester terhimpun lengkap di bawah ini. Kontribusi gua: menyusun rekap data lintas divisi beserta FAQ hasil Minggu 14, membuka rapat, mengakui kesalahan framing klaim SOP saat ditantang Bima dan Rendra, merancang skema *handover* yang melepaskan ketergantungan pada diri gua pribadi, menjalankan replay koreksi pembukaan, dan menjaga dokumentasi *dissent* Naufal tetap utuh.
+
+**1. Person/Character/State Map dan Performance Plan (sebelum rapat 4 Desember):**
+
+| Person / Character | Role & Power | Objective / Concern | Initial TAIDA State |
+|---|---|---|---|
+| **Naufal** (Ketum 2023, demisioner) | Authority tertinggi saat ini | Ingin hasil uji coba masuk aturan formal organisasi (GBPK/SOP) sebelum serah terima | **Action mendorong formalisasi** |
+| **Bima** (Kadiv HR, 2024) | Authority administrasi & Discord | Capek mengejar update sheet trainer; butuh sistem nol beban kejar-kejaran | **Interest bercampur frustrasi administratif** |
+| **Tari** (Kadiv Game Design, 2024) | Pemilik proyek divisi | Melihat manfaat pemanasan untuk sprint, tapi menolak kewajiban kaku yang memakan jam PIC | **Desire bersyarat (lindungi relawan)** |
+| **Rendra** (Kadiv Programming, 2024) | Pemilik alur teknis code | Video walkthrough saja gagal membereskan PR pertama; butuh bantuan ringan & realistis | **Attention kritis pada titik macet nyata** |
+| **Rafi** (Member baru, 2026) | Power paling rendah | Khawatir pengurus baru mengembalikan sistem evaluasi lulus/gagal bila dijadikan SOP | **Desire berhati-hati (butuh proteksi asas opsional)** |
+
+**Performance plan:** (1) Paparan data transisi 2 menit lengkap dengan batas sampel; (2) Uji interpretasi data oleh tiap pihak; (3) Pembahasan celah *ownership* & opsi masa depan; (4) Negosiasi kesepakatan + *handover* peran gua; (5) Penutupan eksplisit dengan pencatatan *dissent*.
+
+**2. Cuplikan Transkrip & Decisive Adaptation (Closed-Loop Moment, 4 Desember):**
+
+> **Gua (pembukaan awal):** "Dari 4 minggu masa transisi, di GD dan Art ada 6 yang siap sprint dan 3 yang komunikasi terbuka alih-alih ghosting. Data ini membuktikan model pemanasan berhasil dan siap disahkan jadi SOP tetap buat Musyawarah Anggota besok."
+>
+> **Bima (HR):** "Bentar Mer — lo bilang 'membuktikan berhasil dan siap jadi SOP tetap', tapi kenyataannya 3 minggu ini gua yang terus-terusan ngejar trainer biar ngisi sheet tracking HR dan sering telat. Kalau lo nanti selesai tugas sebagai inisiator, siapa yang nanggung kejar-kejaran administrasi SOP itu di kepengurusan baru?"
+>
+> **Rendra (Programming):** "Sama, gua nggak setuju langsung dibikin SOP tetap. Video walkthrough emang ditonton 5 orang, tapi 2 orang tetep macet pas bikin *pull request* pertama. Masalah anak baru di Programming bukan kurang video, tapi nggak ada jalur tanya 5 menit pas mereka lagi eksekusi PR."
+>
+> **Rafi (Member baru):** "Iya kak, gua takut kalau langsung masuk SOP wajib, pengurus tahun depan malah ngira ini tes seleksi lagi padahal belum tentu trainer tiap divisi cukup."
+>
+> **Gua (Decisive Adaptation — menghentikan agenda pengesahan SOP):** "Stop dulu. Gua tarik kalimat gua barusan — gua terlalu cepat loncat ke kata 'membuktikan' dan 'sahkan jadi SOP tetap'. Kritik Bima, Rendra, sama Rafi nunjukin hal yang nggak kelihatan di angka 6 orang selesai tadi: masalah utama kita sekarang bukan desain materinya lagi, melainkan **kepemilikan beban administrasi (ownership)** yang bikin Bima capek, plus titik macet PR yang nggak bisa dibereskan lewat video satu arah. Kalau kita paksa masuk SOP tetap sekarang, justru bakal mangkrak bulan depan. Jadi gua ubah usulan rapat hari ini: kita nggak lagi bahas pengesahan SOP wajib. Pertanyaan gua ke Bima dan Rendra: format bantuan paling ringan apa yang benar-benar sanggup kalian miliki sendiri tanpa dikejar-kejar, dan kapan gua harus mundur sebagai operator tunggal biar nggak tergantung sama gua?"
+>
+> **Bima:** "Kalau pelacakan nggak pakai sheet terpisah yang harus gua kejar, cukup 1 kolom status sederhana di form proyek masing-masing divisi yang dicek sebulan sekali pas rapat pengurus — gua sanggup. FAQ hasil koreksi kemarin juga udah rapi buat ditempel di `#selamat-datang`."
+>
+> **Rendra:** "Buat Programming, gua nggak butuh modul tugas. Cukup 1 slot *Klinik PR 15 menit* sebulan sekali pas akhir pekan sebelum game jam — tapi yang ikut wajib udah nonton video 10 menit dulu biar nggak nanya dari nol."
+>
+> **Naufal:** "Gua ngerti kendala kalian, tapi menurut gua kalau cuma sukarela tanpa masuk GBPK atau aturan dasar organisasi, pengurus baru bisa aja ninggalin ini total dalam dua bulan."
+>
+> **Gua:** "Keberatan Kak Naufal valid soal risiko keberlanjutan di kepengurusan baru. Tapi apakah memaksakan aturan wajib di GBPK sementara Bima dan Rendra sudah bilang kapasitasnya belum cukup bakal aman buat tim tahun depan? Atau gimana kalau rekomendasi ini tetap ditulis sebagai *Rekomendasi Praktik Sukarela* di berkas serah terima, dan keberatan Kak Naufal soal perlunya payung GBPK tetap kita catat utuh sebagai *specific disagreement* di notulen Musyawarah Anggota supaya pengurus terpilih bisa menilai langsung?"
+>
+> **Naufal:** "Oke. Gua tetep nyatet itu nggak setuju kalau nggak ada payung formalnya, tapi gua setuju rekomendasi plus data transisi kita bawa apa adanya ke Musyawarah Anggota."
+
+**3. Hasil Akhir — Agreement, Handover, Specific Disagreement, dan Relationship Outcome:**
+
+- **Agreement Eksplisit (disepakati 4 dari 5 stakeholder dengan catatan dissent Naufal):**
+  1. Program **tidak** dijadikan SOP wajib organisasi; status resminya adalah **Rekomendasi Praktik Sukarela per Divisi** untuk kepengurusan 2027.
+  2. **Ownership jelas tanpa ketergantungan HR:** Sheet tracking terpisah dihapus dan diganti 1 kolom status pada form proyek masing-masing divisi (owner: tiap Kadiv, dicek bulanan di rapat pengurus). Dokumen FAQ lintas divisi hasil Minggu 14 (sudah disesuaikan jadwal Programming) dipasang di kanal `#selamat-datang` Discord oleh Bima pada **Senin, 7 Desember 2026**.
+  3. **Penyesuaian Programming:** Rendra membuka 1 slot *Klinik PR 15 menit* bulanan menjelang game jam (video 10 menit sebagai prasyarat).
+  4. **Exit & Handover Omerio:** Gua menyerahkan seluruh dokumen Notion, template non-Git, dan FAQ kepada Tari dan Bima paling lambat **12 Desember 2026**, serta secara sadar **berhenti menjadi operator tunggal** agar keberlanjutan sistem berada pada struktur organisasi, bukan bergantung pada individu gua.
+- **Specific Disagreement yang Dipertahankan:** Naufal tetap mencatat ketidaksetujuan bahwa tanpa pencantuman di GBPK/aturan formal, program berisiko dilupakan oleh pengurus baru. Dissent ini ditulis resmi di bagian akhir notulen serah terima.
+- **Relationship Outcome:** Bima mengonfirmasi beban administrasi kejar-kejarannya selesai; Rendra memperoleh solusi konkret (*Klinik PR 15 menit*) tanpa merasa dipaksa membuat modul; Rafi menyatakan asas sukarela tetap terlindungi; dan Naufal tetap merasa dihormati otoritasnya karena data dan catatan ketidaksetujuannya masuk berkas resmi akhir tahun.
+
+**4. Observer Evidence (Dimas, 6 Butir Evaluasi Capstone) & Replay 5 Desember:**
+
+- **Asumsi yang diuji:** Asumsi pembuka gua bahwa data 4 minggu *"membuktikan siap jadi SOP tetap"* terpatahkan oleh Bima dan Rendra.
+- **Hidden concern yang ditemukan:** Kelelahan tersembunyi Bima mengejar sheet trainer dan macetnya eksekusi PR pasca-video di Programming.
+- **Perubahan repertoire:** Berhenti dari mode advokasi solusi (menghentikan dorongan SOP tetap) menuju mode *facilitation & co-design* batas kapasitas bersama.
+- **Moment state bergerak/mundur:** Saat Bima dan Rendra menolak status SOP tetap, state bergeser mundur dari *Action* semu ke *Interest/Negotiation* atas *ownership* yang realistis.
+- **Komitmen eksplisit:** Pemindahan kolom status ke form proyek, pemasangan FAQ 7 Des oleh Bima, *Klinik PR* bulanan Rendra, serta *handover* 12 Des oleh Omerio.
+- **Kritik spesifik observer untuk perbaikan (*Replay*):** Dimas mencatat: *"Perubahan sikap lo di menit ke-10 itu tepat, tapi kalimat pembuka lo ('data membuktikan berhasil dan siap disahkan') kedengaran terlalu kuat untuk sampel 4 minggu."*
+- **Bukti Replay 3 Menit (Sabtu, 5 Desember pukul 09.15 WIB bersama Dimas & Tari):** Gua mengulang penyampaian pembukaan di depan Dimas dan Tari dengan framing baru:  
+  > *"Data kecil 4 minggu ini mengindikasikan pola keterbukaan meningkat — 6 peserta menyelesaikan pemanasan dan 3 memilih berkomunikasi terbuka alih-alih menghilang. Namun, keterlambatan pengisian sheet HR dan 2 kendala PR setelah video di Programming menunjukkan masih ada celah ownership yang perlu kita uji bersama hari ini sebelum memutuskan lanjut, berubah, atau berhenti."*  
+  Dimas mengonfirmasi: *"Nah, pembukaan yang ini langsung mengajak orang menguji interpretasi bersama tanpa membuat Bima atau Rendra langsung pasang posisi defensif dari menit pertama."*
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Menyatukan bacaan peran, kuasa, dan beban tiap person (Naufal yang mengejar warisan formal sebelum lengser, Bima yang kewalahan administrasi, Rendra yang fokus ke titik macet teknis PR, Tari dan Rafi yang menjaga budaya sukarela), sekaligus menata ulang *character* gua sendiri dari "inisiator/operator" menjadi "fasilitator yang menyerahkan kepemilikan". |
+| Objective & state | Komunikasi bekerja penuh sebagai *closed loop*: ketika respons Bima dan Rendra memperlihatkan bahwa *state* kelompok belum berada di *Action* untuk SOP permanen, gua memperbarui hipotesis di tempat, melepaskan target pengesahan wajib, dan mengelola ketidakpastian kapasitas bersama-sama. |
+| Repertoire & language | Menggabungkan paparan ringkas berbasis batas sampel, *de-escalation* saat ditantang ("gua tarik kalimat gua barusan"), pemetaan ulang *ownership*, hingga perbaikan bahasa klaim kausal pada sesi *replay* 5 Desember (*"membuktikan"* → *"mengindikasikan... masih ada celah yang perlu kita uji"*). |
+| Response & adaptation | Penolakan Bima dan Rendra langsung menghasilkan *decisive adaptation*: membatalkan agenda SOP tetap, meniadakan sheet tracking terpisah, melahirkan *Klinik PR 15 menit* di Programming, serta menetapkan tanggal keluar gua sebagai operator (12 Desember). |
+| Agreement/action | Menyeimbangkan aksi dan relasi secara utuh (*"a good no is better than a bad yes"*): kesepakatan akhir lebih sempit dari ambisi awal gua, namun jauh lebih *feasible* karena memiliki owner nyata, tanggal aksi (7 Des FAQ, 12 Des handover), dan tetap merawat *specific disagreement* Naufal. |
+| Relationship outcome | Semua pihak menutup proses transisi dengan rasa didengar dan tanpa kelelahan relasi; tidak ada yang merasa dijebak oleh komitmen palsu menjelang pergantian kepengurusan. |
+
+## Penggunaan AI
+
+AI (Claude) **tidak** digunakan selama rapat maupun saat menuliskan refleksi pribadi. AI hanya dipakai **sesudah** rapat 4 Desember untuk menguji kelengkapan draf notulen terhadap lima pertanyaan *AI judgment*:
+1. **Peran AI yang dipilih:** *Mirror/Checker* pasca-rapat — memeriksa apakah draf notulen gua menyamarkan keberatan Naufal atau melebih-lebihkan kesimpulan data 4 minggu.
+2. **Mengapa tidak lebih banyak atau lebih sedikit AI:** Tidak dipakai sebagai *Mediator* atau *Facilitator* langsung saat rapat karena konflik di ruangan menyangkut kepercayaan, kelelahan relasi HR–trainer, dan dinamika kuasa antar-angkatan yang hanya dapat dirasakan langsung oleh manusia. Memakainya sebatas pengecek kelengkapan notulen sudah cukup.
+3. **Data dan authority yang diberikan:** Hanya ringkasan teks notulen yang disamarkan nama lengkapnya; tanpa transkrip verbatim Discord, tanpa data pribadi anggota M atau Rafi, dan tanpa otoritas membuat keputusan.
+4. **Apa yang direvisi atau ditolak manusia:** AI mengusulkan satu rekomendasi tambahan pada notulen: *"Tetapkan KPI target kelulusan 80% untuk kuartal pertama kepengurusan baru agar program tetap terukur."* Gua **menolak** usulan tersebut karena secara langsung bertentangan dengan keputusan nyata rapat (Tari, Rafi, Rendra, dan Bima sudah sepakat menjaga asas tanpa skor wajib).
+5. **Siapa yang bertanggung jawab jika output salah:** Sepenuhnya gua sebagai penyusun notulen sebelum dibagikan ke seluruh peserta rapat untuk koreksi faktual.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Kritik langsung Bima & Rendra selama rapat membongkar titik buta *ownership* yang luput dari data angka; catatan observer Dimas menyoroti overklaim kata *"membuktikan"* pada pembukaan awal dan memvalidasi perbaikannya saat *replay* 5 Desember.
+
+**Adaptation/replay:** Mengubah pembukaan presentasi data saat replay 5 Desember bersama Dimas dan Tari dari klaim *"membuktikan berhasil"* menjadi *"mengindikasikan pola keterbukaan meningkat... sementara celah ownership perlu kita uji bersama"*, serta mentransformasikan desain program pasca-rapat menjadi *Klinik PR 15 menit* dan pelacakan 1 kolom tanpa sheet HR terpisah.
+
+**Refleksi satu semester (Minggu 1 → Minggu 15):**
+1. **Default lama saya:** Di awal semester (Minggu 1–2), ketika menemukan ketidaksesuaian rencana — seperti fitur GDD tidak diimplementasikan atau anggota pasif — default otomatis saya adalah menjadi *"Enforcer"* yang berfokus mencari siapa yang salah atau langsung menyodorkan dokumen solusi panjang untuk menyelesaikan masalah secepatnya.
+2. **Evidence perubahan saya:** Di Minggu 2 saya mulai belajar menunda reaksi dengan jurnal `fact–story–pertanyaan`; di Minggu 5 asumsi "kurang promosi" dibalikkan oleh data Kak Dani; di Minggu 6–11 saya belajar bergerak bertahap melewati TAIDA dan menghentikan keputusan sepihak saat Rafi serta Rendra diam; dan di Capstone Minggu 15 saya secara nyata menarik klaim pengesahan SOP tetap saat Bima dan Rendra mengungkap celah *ownership*, lalu rela melepas posisi operator pada 12 Desember.
+3. **Character communicator yang ingin saya bangun:** Fasilitator dan rekan teknis yang memadukan **humility** (berani mengakui asumsi dan keterbatasan data), **courage** (mengangkat suara yang diam dan menghentikan *false consensus*), **care** (melindungi orang berkuasa rendah seperti Rafi, M, dan Mas Anto), serta **accountability** (membuat kesepakatan dengan owner dan batas waktu nyata, bukan janji kabur).
+4. **Satu relationship habit saya:** Sebelum menyimpulkan alasan di balik sikap atau keheningan orang lain, saya membiasakan diri menyebut observasi faktual terlebih dahulu lalu bertanya untuk menguji interpretasi saya — dan di akhir diskusi memberi ruang khusus untuk keberatan yang belum terucap.
+5. **Aturan pribadi saya untuk AI:** AI boleh membantu saya mempersiapkan skenario (*Coach*), menerjemahkan jargon lintas audiens (*Translator*), atau mengaudit ambiguitas draf (*Mirror/Copilot*) **hanya dengan data tersamarkan**; namun AI dilarang menulis komunikasi dengan risiko relasi tinggi (curhat personal, permohonan maaf, konflik) maupun menetapkan komitmen atau otoritas atas nama manusia.
+
+**Next practice:** Menerapkan protokol *closed-loop communication* dan pembatasan klaim data ini langsung saat proses serah terima peran kepengurusan GIM ITB pada 12 Desember 2026 serta di proyek kerja sama mata kuliah tingkat lanjut semester 4 nanti.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 5 stakeholder lintas power, authority, & state; secara sadar mengubah peran pribadi (menyerahkan *ownership* & keluar dari posisi operator) |
+| Objective & State | 4 | Mengintegrasikan data kecil dengan uncertainty jujur; mengenali pergeseran state mundur ketika Bima & Rendra menolak SOP tetap |
+| Repertoire, Language & AI | 4 | Memadukan paparan, *de-escalation*, fasilitasi dissent, replay perbaikan framing pembukaan (5 Des), dan jawaban lengkap atas 5 prinsip AI judgment |
+| Response & Adaptation | 4 | *Decisive adaptation* menghentikan dorongan pengesahan SOP wajib di tengah rapat dan merancang ulang sistem pelacakan + *Klinik PR 15 menit* berdasarkan respons aktual |
+| Agreement, Action & Relationship | 4 | Kesepakatan eksplisit (status sukarela, FAQ 7 Des, Klinik PR, exit handover 12 Des) + *specific disagreement* Naufal terjaga utuh dengan relasi kerja tetap sehat |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

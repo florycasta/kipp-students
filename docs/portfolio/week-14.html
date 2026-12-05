@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="AI role, prompt, output, human revision, boundary, dan risk.">
+<meta name="description" content="Desain komunikasi bermediasi AI pada dua kasus risiko berbeda: Copilot/Translator untuk FAQ lintas divisi vs Human-owned untuk DM sensitif anggota yang ingin hiatus.">
 
 <title>AI-Mediated Communication Design – Portfolio KIPP-2</title>
 <style>
@@ -286,7 +286,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    AI role, prompt, output, human revision, boundary, dan risk.
+    Desain komunikasi bermediasi AI pada dua kasus risiko berbeda: Copilot/Translator untuk FAQ lintas divisi vs Human-owned untuk DM sensitif anggota yang ingin hiatus.
   </div>
 </div>
 
@@ -330,19 +330,176 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> Rabu, 2 Desember – Kamis, 3 Desember 2026 (penyusunan desain peran AI, eksperimen prompt &amp; revisi FAQ lintas divisi via dokumen bersama, review HR oleh Bima, serta respons DM personal via Discord). Kegiatan berlangsung setelah respons publik Minggu 13 menghasilkan 14 masukan/pertanyaan baru dan memunculkan satu kasus DM personal sensitif.</p>
+<p><strong>Persons, characters, dan relationship:</strong> 1. <strong>Gua</strong> (trainer &amp; inisiator panduan masa transisi, angkatan 2025) — perancang dan penanggung jawab komunikasi, bukan pemegang otoritas pengesahan UKM. 2. <strong>Bima</strong> (Kadiv HR/Internal, angkatan 2024) dan <strong>Tari / Rendra</strong> (Kadiv Game Design &amp; Programming) — reviewer berwenang atas akurasi alur divisi dan izin penayangan di kanal <code>#selamat-datang</code> Discord GIM. 3. <strong>Pembaca publik / member baru lintas divisi</strong> — menanyakan hal teknis dan non-teknis (dari medium Drive/Figma di Art hingga jadwal <em>Repo Q&amp;A</em> di Programming) setelah melihat posting Minggu 13. 4. <strong>Anggota berinisial M</strong> (member baru angkatan 2026 di batch masa transisi) — mengirim DM pribadi pada 2 Desember malam dengan isi curhat emosional bahwa ia merasa tertinggal, gagal memahami tugas karena padatnya nilai/kuis kuliah, dan berencana keluar dari GIM.</p>
+<p><strong>Objective dan initial state:</strong> Gua menghadapi dua tugas komunikasi dengan <strong>tingkat <em>relationship risk</em> yang bertolak belakang</strong>: - <em>Tugas A (Risiko Relasi Rendah–Sedang):</em> Mengelompokkan 14 masukan/komentar anonim dari Minggu 13 menjadi draf <strong>FAQ Masa Transisi Lintas Divisi</strong> yang ringkas dan akurat untuk persiapan rapat penutupan (Minggu 15), tanpa menyelipkan janji atau otoritas palsu. - <em>Tugas B (Risiko Relasi Tinggi):</em> Membalas DM personal <strong>M</strong> yang rentan secara emosional, dengan menjaga <em>relationship ownership</em>, martabat pribadi, serta <em>informed choice</em> (tidak membujuk paksa agar bertahan demi angka pilot).</p>
+<p>Objective gua: memilih dan membatasi enam peran AI (<em>Mirror, Coach, Translator, Copilot, Mediator, Delegate</em>) secara proporsional pada kedua situasi, membuktikan <em>human-in-the-loop</em> yang nyata lewat perbandingan prompt–output–revisi, serta mengaudit tujuh risiko AI secara eksplisit.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<p>Seluruh matriks pemisahan peran AI, <em>person-centered prompt</em>, kutipan output mentah AI yang bermasalah, tabel revisi manusia, koreksi faktual dari Bima pada 3 Desember, audit tujuh risiko, serta bukti keputusan jalur komunikasi manusiawi untuk anggota M didokumentasikan lengkap di bawah ini. Kontribusi gua: memetakan batas risiko tiap tugas sebelum membuka AI, menyusun prompt berbatas fakta, mengidentifikasi 4 kegagalan akurasi/otoritas pada output AI, mengoreksi ulang bersama Bima, dan menulis serta mengirim balasan personal ke M sepenuhnya sebagai manusia.</p>
+<p><strong>1. Matriks Pemilihan dan Pembatasan Peran AI:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tugas komunikasi</th>
+<th>Risiko relasi &amp; otoritas</th>
+<th>Peran AI yang dipilih</th>
+<th>Peran AI yang ditolak &amp; batas tanggung jawab manusia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>A1.</strong> Mengelompokkan 14 pertanyaan/komentar anonim hasil Minggu 13</td>
+<td>Rendah</td>
+<td><strong>Copilot</strong> (<em>pattern clustering</em>)</td>
+<td>Tidak mengunggah nama/akun pengomentar; manusia memeriksa apakah ada nuansa keberatan minoritas yang tergabung salah</td>
+</tr>
+<tr class="even">
+<td><strong>A2.</strong> Menerjemahkan istilah teknis Git/sandbox ke bahasa ramah Divisi Art &amp; non-teknis untuk draf FAQ</td>
+<td>Sedang</td>
+<td><strong>Translator</strong> + <strong>Copilot</strong></td>
+<td>Dilarang mengarang kebijakan baru; manusia mengaudit tiap klaim terhadap kesepakatan Opsi B Minggu 11 dan meminta <em>approval</em> Bima/Rendra</td>
+</tr>
+<tr class="odd">
+<td><strong>B1.</strong> Mengaudit nada draf balasan DM saya ke anggota <strong>M</strong> sebelum dikirim</td>
+<td><strong>Tinggi</strong> (kerentanan emosional &amp; rasa gagal)</td>
+<td><strong>Mirror</strong> (internal, <em>before</em>) — hanya pada draf kata gua sendiri, tanpa isi DM mentah M</td>
+<td><strong>Dilarang memakai Copilot penulis balasan atau Delegate.</strong> AI hanya memantulkan apakah kalimat buatan gua sendiri terdengar menggurui/menekan</td>
+</tr>
+<tr class="even">
+<td><strong>B2.</strong> Memutuskan isi respons, mendengarkan M, dan menerima pilihan hiatus</td>
+<td><strong>Tinggi</strong></td>
+<td><strong>Tidak digunakan (Human-only)</strong></td>
+<td>Relationship ownership, empati, dan penerimaan pilihan M sepenuhnya dipegang gua</td>
+</tr>
+<tr class="odd">
+<td><strong>C.</strong> Persetujuan final &amp; publikasi FAQ di kanal resmi <code>#selamat-datang</code></td>
+<td>Tinggi (<em>authority boundary</em>)</td>
+<td><strong>Tidak digunakan</strong></td>
+<td>Authority final tetap di tangan Bima (HR) dan Kadiv terkait</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2. Person-Centered Prompt &amp; Output Mentah AI (Tugas A — Draf FAQ Masa Transisi):</strong></p>
+<blockquote class="blockquote">
+<p><strong>Prompt yang gua kirim ke Claude (2 Desember pukul 21.10 WIB):</strong><br>
+<em>“Saya berperan sebagai trainer/kontributor mahasiswa di UKM game dev kampus (bukan pemilik otoritas final UKM) yang menyusun FAQ 1 halaman untuk anggota baru lintas divisi (Game Design, Art, Programming) berdasarkan 14 pertanyaan anonim berikut [daftar 14 tema teranonymisasi ditempel]. Pembaca ada yang cemas soal jadwal UAS dan bingung apakah wajib pakai Git. Fakta yang tersedia: (1) Game Design &amp; Art menyediakan latihan pemanasan opsional tanpa nilai di Figma/Drive atau sandbox; (2) Programming memakai 1 sesi Repo Q&amp;A 30 menit tanpa modul wajib; (3) Form feedback tidak meminta nama atau NIM; (4) Ini masih rekomendasi masa transisi, bukan SOP permanen. Aturan wajib: gunakan hanya fakta di atas; jika butuh jadwal atau kebijakan yang belum tertulis, tulis <code>[PERLU KONFIRMASI]</code>; jangan menjanjikan hasil atau mengklaim semua divisi memakai sistem yang sama.”</em></p>
+</blockquote>
+<p><strong>Bagian output mentah AI yang bermasalah (terdeteksi saat human review):</strong> 1. AI menulis pembukaan: <em>“Sistem onboarding baru GIM ini memastikan seluruh anggota baru lintas divisi tidak akan lagi kebingungan di bulan pertama.”</em> → <strong>Hallucination / Overpromise</strong> (fakta tidak pernah menjamin 0 kebingungan). 2. AI menulis jawaban poin 1: <em>“Seluruh divisi di GIM kini resmi menerapkan Starter Quest sebagai panduan utama sebelum proyek.”</em> → <strong>Authority Error</strong> (melangkahi Bima/Rendra dan menyalahi kesepakatan modular Opsi B Minggu 11). 3. AI menulis tombol penutup FAQ: <em>“Klik ‘Saya Berjanji Menyelesaikan Pemanasan dalam 7 Hari’ untuk menjaga status keaktifan Anda.”</em> → <strong>Manipulation</strong> (menciptakan tekanan komitmen semu dan melanggar prinsip non-evaluatif Tari &amp; Rafi). 4. AI menulis poin privasi: <em>“Seluruh data dan pesan Anda dijaga kerahasiaannya dengan aman oleh sistem kami.”</em> → <strong>Vague claim</strong> yang tidak bisa diverifikasi.</p>
+<p><strong>3. Human Revision Table &amp; Verifikasi Otoritas Nyata (3 Desember 2026):</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Output AI</th>
+<th>Revisi manusia (Omerio)</th>
+<th>Alasan revisi &amp; prinsip yang dijaga</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>“Memastikan seluruh anggota baru tidak akan lagi kebingungan”</em></td>
+<td><em>“Panduan masa transisi ini disusun untuk memberi titik awal yang jelas; bila masih ada yang membingungkan, silakan hubungi trainer divisi.”</em></td>
+<td><strong>Akurasi &amp; kejujuran uncertainty</strong> (menghilangkan klaim garansi palsu)</td>
+</tr>
+<tr class="even">
+<td><em>“Seluruh divisi kini resmi menerapkan Starter Quest sebagai panduan utama”</em></td>
+<td><em>“Untuk Game Design &amp; Art tersedia latihan pemanasan opsional (di Notion/Drive/Figma); untuk Programming tersedia sesi Repo Q&amp;A 30 menit.”</em></td>
+<td><strong>Authority boundary</strong> &amp; konsistensi kesepakatan multi-pihak Minggu 11</td>
+</tr>
+<tr class="odd">
+<td><em>“Klik ‘Saya Berjanji Menyelesaikan dalam 7 Hari’ untuk menjaga status keaktifan”</em></td>
+<td><em>(Dihapus total; diganti:)</em> <em>“Pemanasan ini opsional tanpa skor lulus/gagal. Bila sedang padat UAS, prioritaskan kuliah dan beri tahu trainer atau pilih jalur ringan nanti.”</em></td>
+<td><strong>Anti-manipulation</strong> &amp; menjaga <em>informed choice</em></td>
+</tr>
+<tr class="even">
+<td><em>“Dijaga kerahasiaannya dengan aman oleh sistem kami”</em></td>
+<td><em>“Form feedback anonim tidak meminta nama, NIM, maupun username Discord — hanya pilihan divisi (opsional).”</em></td>
+<td><strong>Verifiable fact</strong> (klaim konkret yang dapat dicek pembaca)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verifikasi lanjutan oleh manusia berwenang (3 Desember pukul 13.15 WIB):</strong> Ketika gua menyerahkan draf FAQ hasil revisi ke Bima dan Rendra sebelum difinalisasi untuk rapat Minggu 15, Bima menemukan bahwa <strong>jadwal sesi Repo Q&amp;A Programming tertulis “Minggu pertama Desember”</strong> padahal jadwal UAS Rendra sudah dimulai dan sesi perlu digeser atau disesuaikan ke klinik singkat pasca-UAS/rekaman video. Rendra mengonfirmasi perubahan jadwal tersebut (<em>“[PERLU KONFIRMASI]”</em> sebelumnya belum terisi akurat di draf awal). Ini menunjukkan bahwa AI <em>tidak tahu</em> jadwal aktual manusia di lapangan sampai pemilik wewenang mengeceknya.</p>
+<p><strong>4. Penanganan Jalur Risiko Tinggi — DM Anggota M (Mirror Only → Human-Owned):</strong></p>
+<ul>
+<li><strong>Yang TIDAK dilakukan:</strong> Gua tidak menempelkan isi chat curhat M ke AI dan tidak meminta AI membuatkan balasan empatik (<em>“buatkan balasan yang menenangkan agar M tidak keluar”</em>). Alasannya: M menceritakan kecemasan akademik pribadi dalam ruang percaya satu-satu; menyerahkan respons emosional kepada AI merusak <em>authenticity</em>, berisiko <em>profiling</em> kerentanan M, dan mengikis <em>human relationship ownership</em>.</li>
+<li><strong>Yang dilakukan dengan AI (<em>Mirror</em> terbatas pada kata gua sendiri):</strong> Sebelum menekan kirim, gua menulis draf balasan gua sendiri lalu bertanya ke AI tanpa konteks nama/detail masalah M: <em>“Baca draf balasan personal ini. Tanpa mengubah maknanya, tandai kalimat mana yang terdengar menggurui, memaksa orang bertahan, atau meremehkan kecemasannya.”</em> AI menandai satu kalimat gua (<em>“Sayang banget kalau keluar sekarang padahal baru mulai, coba bertahan dulu sebentar”</em>) sebagai nada yang <strong>mendesak dan memicu rasa bersalah</strong>. Gua menghapus kalimat itu.</li>
+<li><strong>Balasan manusiawi final yang gua kirim ke M (2 Des pukul 22.05 WIB):</strong> Gua menghargai keterbukaan M, menegaskan bahwa prioritas kuliah dan kesehatan mentalnya lebih utama daripada proyek UKM, dan menyampaikan bahwa memilih <em>hiatus</em> secara terbuka jauh lebih sehat daripada memaksakan diri lalu menghilang. M membalas dengan lega (<em>“Makasih kak nggak maksa gua stay dan nggak nganggep gua gagal, semester depan kalau jadwal aman gua pengen balik lagi”</em>).</li>
+</ul>
+<p><strong>5. Audit Tujuh Risiko &amp; Alasan Tidak Memakai Lebih Banyak AI:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Risiko AI</th>
+<th>Bentuk risiko pada kasus ini</th>
+<th>Mitigasi konkret yang dijalankan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Hallucination</strong></td>
+<td>AI mengarang klaim “menjamin tidak bingung lagi” &amp; “aman terenkripsi”</td>
+<td>Dihapus/diganti dengan fakta terverifikasi (<code>form tanpa nama/NIM</code>)</td>
+</tr>
+<tr class="even">
+<td><strong>2. Profiling</strong></td>
+<td>Risiko mengklasifikasikan M atau penanya pasif sebagai “tidak berkomitmen”</td>
+<td>Chat M tidak diunggah ke AI; kategorisasi hanya berdasar topik pertanyaan anonim</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Manipulation</strong></td>
+<td>AI menyarankan tombol janji palsu “7 hari” &amp; nada menekan di draf DM</td>
+<td>Dihapus total; opsi menolak/hiatus dibuka terang</td>
+</tr>
+<tr class="even">
+<td><strong>4. Loss of authenticity</strong></td>
+<td>Balasan personal ke M bisa terdengar template/palsu bila ditulis Copilot</td>
+<td>Seluruh interaksi ke M ditulis murni oleh gua; hanya audit nada draf sendiri</td>
+</tr>
+<tr class="odd">
+<td><strong>5. Dependency</strong></td>
+<td>Ketergantungan pada chatbot akan membuat trainer malas membaca kebingungan nyata anggota</td>
+<td>Menolak membuat Discord FAQ Bot; interaksi tanya jawab tetap lewat trainer manusia</td>
+</tr>
+<tr class="even">
+<td><strong>6. Privacy leakage</strong></td>
+<td>Kebocoran identitas 14 pengomentar atau curhat personal M ke model eksternal</td>
+<td>Penghapusan nama, NIM, username Discord sebelum prompt disusun</td>
+</tr>
+<tr class="odd">
+<td><strong>7. Authority error</strong></td>
+<td>AI melampaui mandat dengan menulis “seluruh divisi resmi wajib Starter Quest”</td>
+<td>Diperiksa terhadap notulen Minggu 11 dan divalidasi oleh Bima &amp; Rendra</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Alasan tidak menggunakan peran <em>Delegate</em> (seperti FAQ Chatbot otomatis di Discord):</strong> Volume pertanyaan saat ini masih kecil (~14 masukan) sehingga sangat terjangkau ditangani langsung oleh trainer manusia; pertanyaan anggota baru sering menyimpan kecemasan personal seperti kasus M yang butuh kepekaan empatik manusia bukan jawaban otomatis; dan AI tidak memiliki otoritas memberi pengecualian jadwal atau mengubah kesepakatan divisi.</p>
 </div>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -352,51 +509,49 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Memisahkan peran komunikator manusia (pemegang kepercayaan &amp; otoritas) dengan peran sistem pendukung AI secara tegas. Memperlakukan pembaca FAQ dan anggota M sebagai <em>persons</em> dengan beban akademik dan kerentanan nyata — bukan objek optimasi kepatuhan.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Membedakan tujuan pada dua domain risiko: efisiensi &amp; kejelasan lintas divisi pada Tugas A vs menjaga martabat, pilihan bebas, dan kepercayaan relasi pada Tugas B. Pada kasus M, keberhasilan bukan “M batal keluar”, melainkan M merasa dihargai dan menjaga pintu relasi tetap terbuka untuk semester depan.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Menerapkan <em>person-centered prompting</em> lengkap (menyebut karakter, fakta vs batas, instruksi <code>[PERLU KONFIRMASI]</code>, dan larangan mengarang), serta menggunakan 3 peran AI yang berbeda secara terukur (<em>Copilot, Translator, Mirror</em>) sambil menolak <em>Delegate</em>.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Menemukan 4 penyimpangan serius dalam output AI (overpromise, kesalahan otoritas lintas divisi, CTA manipulatif, klaim privasi kabur) dan melakukan koreksi manual; lalu menyempurnakan draf lagi setelah Bima dan Rendra mengoreksi jadwal UAS Programming. Pada kasus M, audit <em>Mirror</em> membantu menghapus satu kalimat bernada mendesak sebelum terkirim.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Draf FAQ hasil revisi siap diajukan untuk pengesahan pemakaian kanal Discord di pertemuan evaluasi masa transisi (Minggu 15), dan status M disepakati sebagai <em>hiatus</em> resmi di catatan divisi tanpa stigma.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Anggota M mengungkapkan rasa lega dan niat kembali semester depan — bukti <em>relationship ownership</em> tetap di tangan manusia. Bima dan Rendra mempercayai draf FAQ karena kendali faktual dan batas otoritas mereka dijaga sejak draf awal.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
-<ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
-</ul>
+<p>Halaman ini sendiri merupakan rancangan langsung eksperimen AI Minggu 14 (rincian prompt, output mentah, tabel 4 revisi, dan batas peran <em>Copilot/Translator/Mirror</em> versus <em>Human-only</em> terdokumentasi di bagian Evidence di atas). Satu hal tambahan yang tetap dijaga: penulisan analisis refleksi di bagian ini dilakukan sendiri oleh gua berdasarkan log kejadian 2–3 Desember 2026 tanpa meminta AI menilai performa gua sendiri.</p>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> 1. <strong>Bima (HR, 3 Des):</strong> <em>“Bagus lo udah misahin mana yang Programming mana yang Art tanpa ngaku-ngaku ini SOP resmi. Tinggal sesuaikan jadwal Programming karena Rendra baru bisa habis kuis.”</em> 2. <strong>Anggota M (2 Des via Discord):</strong> <em>“Makasih kak udah dengerin dan nggak maksa gua stay atau nganggep gua gagal, semester depan kalau jadwal aman gua pengen balik lagi.”</em></p>
+<p><strong>Adaptation/replay:</strong> Menyertakan kolom tanggal validitas jadwal dan nama penanggung jawab tiap divisi di bagian paling bawah dokumen FAQ (<em>“Terakhir diverifikasi oleh HR &amp; Kadiv: [Tanggal]”</em>) agar tidak muncul klaim abadi seperti output AI sebelumnya.</p>
+<p><strong>Next practice:</strong> Membawa seluruh temuan dari Minggu 5 hingga Minggu 14 (data masa transisi, FAQ hasil revisi, catatan batas otoritas Bima &amp; Rendra, serta suara Rafi/M) ke dalam <strong>Capstone Performance (Minggu 15)</strong> untuk menghasilkan keputusan final masa transisi yang menyeimbangkan aksi dan hubungan antar-stakeholder.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -407,32 +562,32 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Memisahkan tegas peran manusia vs AI dan membedakan Tugas A (risiko rendah–sedang) dengan Tugas B (DM M berisiko relasi tinggi)</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Objective dijaga berbasis <em>informed choice</em> (menerima pilihan hiatus M tanpa memaksa bertahan demi metrik); escalation &amp; authority jelas</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Prompt person-centered lengkap, perbandingan output mentah vs 4 revisi manusia transparan, audit 7 risiko lengkap, dan alasan menolak <em>Delegate</em> kuat</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Menolak 4 kesalahan output AI, mengoreksi nada mendesak lewat <em>Mirror</em> sebelum mengirim DM ke M, dan mengintegrasikan koreksi jadwal UAS dari Bima/Rendra</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>M merasa aman memilih hiatus dengan relasi baik dan draf FAQ siap dibawa ke rapat; namun <em>sign-off</em> final publikasi FAQ di <code>#selamat-datang</code> baru diputuskan pada pertemuan penutupan di Minggu 15</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 19 / 20 — Lanjut.</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
