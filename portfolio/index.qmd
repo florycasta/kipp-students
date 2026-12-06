@@ -21,3 +21,12 @@ Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang 
 ::: {.callout-tip title="Butuh contoh?"}
 Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
 :::
+
+## Laporan Proyek UAS — KIPP Triune Academic Commons
+
+Kontribusi artefak pada proyek UAS bersama (`azral1962/kipp-triune-academic-commons`, Tema 03 *AI for Academic Writing*, Tim 06):
+
+- **Artefak utama:** `S-W02 (03.02.02)` — *Revisi paragraf, koherensi, dan argumentasi* ([Pull Request #42](https://github.com/azral1962/kipp-triune-academic-commons/pull/42))
+- **Peer review lintas tim:** Review `S-W01 (03.02.01)` milik Tim 05 ([Pull Request #44](https://github.com/azral1962/kipp-triune-academic-commons/pull/44))
+- **Paper Diseminasi (TAIDA):** [Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi](UAS/paper.qmd)
+- **Slide Presentasi 5 Menit (TAIDA):** [Slide Showcase UAS — S-W02](UAS/slides.qmd){target="_blank"}

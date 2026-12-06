@@ -37,3 +37,8 @@ Portfolio ini merekam perkembangan kompetensi pada mata kuliah **{{< var course.
 
 Gunakan [indeks portfolio](portfolio/index.qmd) untuk melihat status seluruh minggu. Halaman tersebut membaca field `status`, `self_score`, dan `assessor_score` dari setiap file evidence.
 
+### Laporan Proyek UAS (Triune Academic Commons)
+
+- **Paper TAIDA (`S-W02`):** [Paper Diseminasi Artefak S-W02: Revisi Paragraf, Koherensi, dan Argumentasi](portfolio/UAS/paper.qmd)
+- **Slide 5 Menit (`S-W02`):** [Slide Showcase RevealJS UAS](portfolio/UAS/slides.qmd){target="_blank"}
+

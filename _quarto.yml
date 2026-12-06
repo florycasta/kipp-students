@@ -8,6 +8,7 @@ project:
     - "course/*.qmd"
     - "portfolio/*.qmd"
     - "portfolio/UTS/*.qmd"
+    - "portfolio/UAS/*.qmd"
     - "examples/*.qmd"
     - "assessment/*.qmd"
     - "slides/*.qmd"
@@ -83,6 +84,12 @@ website:
         - portfolio/week-13.qmd
         - portfolio/week-14.qmd
         - portfolio/week-15.qmd
+        - section: "Proyek UAS"
+          contents:
+            - text: "Paper TAIDA (S-W02)"
+              href: portfolio/UAS/paper.qmd
+            - text: "Slide 5 Menit (RevealJS)"
+              href: portfolio/UAS/slides.qmd
     - id: assessment
       title: "Assessment"
       style: docked

@@ -1,0 +1,144 @@
+---
+pagetitle: "Slide Showcase UAS — S-W02: Revisi Paragraf, Koherensi, dan Argumentasi"
+author: "Omerio Orlando Manalu (18225117)"
+lang: id
+format:
+  revealjs:
+    theme: [default, ../../slides/slides.scss]
+    width: 1600
+    height: 900
+    margin: 0.05
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    transition: fade
+    center: false
+    navigation-mode: linear
+    chalkboard: true
+    footer: "UAS KIPP-2 · Tema 03 Academic Writing (Tim 06) · S-W02 (03.02.02)"
+    mermaid:
+      theme: neutral
+---
+
+## 1. Revisi Paragraf, Koherensi, & Argumentasi (`S-W02`)
+
+[Attention + Target]{.eyebrow} · Tema 03 *AI for Academic Writing* · **Omerio Orlando Manalu (18225117)**
+
+```{mermaid}
+%%| fig-height: 3.1
+flowchart LR
+  A["Draf AI Cepat Rapi"] --> B["Percaya Diri Semu"]
+  B --> C["Kesenjangan: Klaim Tanpa Bukti"]
+  C --> D["Target: Mahasiswa S1 Penulis"]
+  D --> E["Kendali Argumen & Sitasi"]
+```
+
+- Survei C-W01 (n=25): makin sering AI menulis, PD mandiri makin turun.
+- Wawancara R01–R03: sulit mencari, mencocokkan, dan memeriksa kebenaran sitasi.
+- Target S-W02: mahasiswa S1 mampu merevisi paragraf dalam 15–30 menit.
+
+::: {.notes}
+Selamat pagi Prof. Armein dan rekan-rekan. Saya Omerio Orlando Manalu dari Tim 06, Tema 03 AI for Academic Writing, membawakan artefak S-W02: Revisi Paragraf, Koherensi, dan Argumentasi. Kita mulai dari dilema nyata: mahasiswa sering mengira draf AI yang rapi berarti tulisannya sudah kuat. Padahal, survei tim kami pada kasus C-W01 terhadap 25 mahasiswa ITB menunjukkan paradoks persepsi: semakin sering AI dipakai menulis draf, semakin rendah rasa percaya diri menulis mandiri, dengan korelasi negatif kuat rho minus 0,78. Wawancara singkat dengan tiga mahasiswa luar tim, R01 sampai R03, juga mengungkap masalah berulang: mereka kesulitan mencocokkan klaim dengan bukti serta memeriksa sitasi AI. Karena itu, target S-W02 adalah mahasiswa S1 tingkat dua hingga empat agar mampu memegang kendali argumen dan sumbernya dalam 15 sampai 30 menit.
+:::
+
+---
+
+## 2. Akar Masalah: Risiko "Perbaiki Paragraf" Otomatis
+
+[Interest]{.eyebrow} · Mengapa sekadar meminta AI menulis ulang gagal
+
+```{mermaid}
+%%| fig-height: 3.5
+flowchart TD
+  subgraph A["Jalur AI Sembarangan"]
+    P1["Perintah: Perbaiki Paragraf"] --> P2["Bahasa Halus Tanpa Cek"]
+    P2 --> P3["Risiko: Sitasi Fiktif & Suara Hilang"]
+  end
+  subgraph B["Jalur Triune Intelligence"]
+    T1["Audit Gagasan & Sitasi"] --> T2["Kritik Terbatas (P-W02)"]
+    T2 --> T3["Revisi Penulis Berbasis Bukti"]
+  end
+```
+
+- AI mengejar kelancaran kata, bukan validitas isi paper asli.
+- Walters & Wilder (2023): GPT-4 tetap memfabrikasi 18% sitasi bibliografi.
+- Uji C-W01: ringkasan abstrak AI salah baca 92% dan sebab-akibat.
+
+::: {.notes}
+Mengapa cara biasa meminta AI menulis ulang paragraf justru berbahaya? Karena model bahasa mengoptimalkan kelancaran kata, bukan kebenaran bukti. Riset Walters dan Wilder tahun 2023 menunjukkan bahwa bahkan pada GPT-4, 18 persen kutipan bibliografis masih terfabrikasi dan 24 persen referensi nyata mengandung kesalahan isi. Hal yang sama terjadi pada pengujian kasus C-W01 di kelompok kami: draf awal AI salah merangkum temuan utama studi Zhao dan kolega, dan penguji eksternal U01 serta U02 menemukan kesalahan baca angka 92 persen dari abstrak serta overclaim sebab-akibat dari studi korelasional. Jika mahasiswa langsung mengganti tulisannya dengan output AI, kesalahan itu justru makin tersembunyi di balik gaya bahasa yang rapi, sementara kepemilikan nalar penulis ikut hilang.
+:::
+
+---
+
+## 3. Mekanisme `S-W02`: Tujuh Langkah *Triune Intelligence*
+
+[Desire — Mekanisme]{.eyebrow} · AI mengkritik, manusia menilai bukti dan menulis ulang
+
+```{mermaid}
+%%| fig-height: 3.1
+flowchart LR
+  M1["1-2. Cek Ide & Transisi"] --> M2["3. Label Klaim-Bukti"]
+  M2 --> A1["4. Kritik P-W02 (No Rewrite)"]
+  A1 --> V1["5. Cek DOI / Teks Penuh"]
+  V1 --> M3["6. Tulis Ulang Penulis"]
+  M3 --> U1["7. Uji Pembaca & Rubrik"]
+```
+
+- Fokus pada satu paragraf bermasalah lewat tujuh langkah ringkas.
+- Latih koherensi antarkalimat sekaligus jembatan kata kunci antarparagraf.
+- Langkah 4 melarang AI menulis ulang agar suara penulis bertahan.
+- Terhubung langsung dengan K-W01, K-W02, P-W02, dan jejak C-W01.
+
+::: {.notes}
+Di sinilah S-W02 bekerja sebagai jembatan Triune Intelligence. Pertama, kecerdasan individu: mahasiswa memilih satu paragraf paling lemah, memeriksa satu ide utama di kalimat pertama, mengecek jembatan kata kunci antarparagraf, lalu menandai mana klaim, bukti, dan penjelasan. Kedua, kecerdasan artifisial yang dibatasi: pada langkah keempat, AI lewat template P-W02 hanya diminta mengkritik bagian yang kaku dengan larangan keras menulis ulang paragraf. Ketiga, kecerdasan kolektif: pada langkah kelima hingga ketujuh, penulis wajib membuka DOI atau teks penuh rujukan asli mengikuti aturan K-W02, menulis ulang sendiri dengan pola Klaim, Bukti, Penjelasan, lalu mengujikan kalimat utamanya ke pembaca lain serta rubrik evaluasi. Dengan begitu, AI membantu melihat titik buta tanpa merampas suara penulis.
+:::
+
+---
+
+## 4. Bukti Proses, Revisi PR #42, dan Batasan Jujur
+
+[Desire — Bukti & Quality Gate]{.eyebrow} · Transparan atas yang sudah teruji dan belum
+
+```{mermaid}
+%%| fig-height: 3.5
+flowchart TD
+  W["Wawancara R01-R03"] --> SW["Artefak S-W02 (PR #42)"]
+  N["Review Tim 05: 6 Temuan"] --> R["Revisi 6c02fea: 5/6 Selesai"]
+  R --> SW
+  C["Dipakai di C-W01 & LP-03"] --> SW
+  SW --> B["Batas: Status Draft Menunggu Uji Mandiri"]
+```
+
+- Lima dari enam temuan review PR #42 sudah langsung diperbaiki.
+- Prinsip S-W02 membantu melacak sembilan kesalahan pada kasus C-W01.
+- Simulasi alur Tema 03 oleh penguji U01 meraih skor 19/20.
+- Status tetap draft: uji mandiri khusus S-W02 masih perlu dilengkapi.
+
+::: {.notes}
+Bagaimana bukti kualitasnya sejauh ini, dan apa batasannya? Saya menjaga transparansi bukti tanpa mengarang angka. Pertama, desain langkah S-W02 berakar dari wawancara tiga mahasiswa R01 sampai R03. Kedua, pada Pull Request 42, reviewer lintas tim Nathanael Louis dari Tim 05 memberikan enam temuan perbaikan, dan lima temuan langsung saya selesaikan pada commit 6c02fea—termasuk menambah contoh koherensi antarparagraf, rujukan Purdue OWL dan Zhao 2024, serta patokan lulus rubrik. Ketiga, prinsip S-W02 dipakai di kasus C-W01 yang berhasil mencatat sembilan kesalahan draf, dan alur Tema 03 meraih skor 19 per 20 pada simulasi penguji U01. Meski demikian, saya menyatakan jujur bahwa dokumen S-W02 masih berstatus draft karena uji pengguna mandiri khusus panduan tujuh langkahnya masih perlu diselesaikan sebelum merge.
+:::
+
+---
+
+## 5. Mulai dalam 15 Menit & Ajakan Kolaborasi
+
+[Action]{.eyebrow} · Coba pada satu paragraf hari ini
+
+```{mermaid}
+%%| fig-height: 3.0
+flowchart LR
+  S1["1. Buka S-W02 (PR #42)"] --> S2["2. Pilih 1 Paragraf"]
+  S2 --> S3["3. Kritik & Cek DOI"]
+  S3 --> S4["4. Catat Jejak & Rubrik"]
+  S4 --> S5["5. Uji & Komen PR #42"]
+```
+
+- Ambil satu paragraf tersulit, tidak perlu menunggu draf selesai utuh.
+- Catat revisi memakai format: sebelum, masalah, sesudah, dan alasan.
+- Patokan lulus rubrik: nol Belum dan minimal tiga kriteria Baik.
+- Coba langsung dan laporkan langkah membingungkan pada Pull Request #42.
+
+::: {.notes}
+Bagaimana Anda bisa mencobanya hari ini dalam 15 sampai 30 menit? Pertama, buka berkas S-W02 pada Pull Request 42 atau ikuti tautan di paper UAS saya. Kedua, pilih satu saja paragraf dari makalah atau laporan kuliah Anda yang terasa paling lemah—tidak perlu menunggu seluruh naskah selesai. Ketiga, jalankan cek gagasan utama, gunakan prompt kritik P-W02 tanpa menulis ulang, dan buka minimal satu sumber aslinya sampai teks penuh atau DOI. Keempat, tulis ulang sendiri dan catat perubahan memakai format sebelum, masalah, sesudah, alasan, lalu periksa terhadap patokan lulus rubrik: tidak ada kriteria Belum dan minimal tiga kriteria Baik. Terakhir, jika ada langkah yang terasa membingungkan saat Anda uji, bantu lengkapi siklus uji coba dengan memberi umpan balik di Pull Request 42. Terima kasih.
+:::

@@ -1854,7 +1854,18 @@
     "href": "portfolio/index.html",
     "title": "Indeks Portfolio",
     "section": "",
-    "text": "Perbarui metadata di bagian atas setiap file week-XX.qmd. Nilai status yang disarankan: Belum dimulai, Draft, Siap dinilai, Perlu revisi, atau Tercapai.\n\n\n\n\n\n\nTipButuh contoh?\n\n\n\nLihat contoh portfolio lengkap untuk Minggu 1–15. Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.\n\n\n\n\n\n\n\n\n   \n    \n    \n      Urut berdasar\n      Default\n      \n        Evidence\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nMinggu\n\n\n\nEvidence\n\n\n\nStatus\n\n\n\nSelf\n\n\n\nAssessor\n\n\n\n\n\n\n\n\n1\n\n\nCharacter Map\n\n\nSiap dinilai\n\n\n20\n\n\n—\n\n\n\n\n\n\n2\n\n\nIntra-Self Communication Journal\n\n\nSiap dinilai\n\n\n20\n\n\n—\n\n\n\n\n\n\n3\n\n\nRelationship Conversation\n\n\nSelesai\n\n\n20\n\n\n—\n\n\n\n\n\n\n4\n\n\nFive-Language Translation Portfolio\n\n\nSelesai\n\n\n20\n\n\n—\n\n\n\n\n\n\n5\n\n\nProfessional Discovery Interview\n\n\nSelesai\n\n\n20\n\n\n—\n\n\n\n\n\n\n6\n\n\nTarget–Attention Challenge\n\n\nSiap dinilai\n\n\n18\n\n\n—\n\n\n\n\n\n\n7\n\n\nProblem–Solution Interest Pitch\n\n\nSiap dinilai\n\n\n19\n\n\n—\n\n\n\n\n\n\n8\n\n\nUTS Performance Evidence Package\n\n\nSiap dinilai\n\n\n—\n\n\n—\n\n\n\n\n\n\n9\n\n\nDesire-State Communication\n\n\nSiap dinilai\n\n\n18\n\n\n—\n\n\n\n\n\n\n10\n\n\nAction & Agreement Challenge\n\n\nSiap dinilai\n\n\n19\n\n\n—\n\n\n\n\n\n\n11\n\n\nMulti-Person Negotiation Challenge\n\n\nSiap dinilai\n\n\n19\n\n\n—\n\n\n\n\n\n\n12\n\n\nCommunity Communication Challenge\n\n\nSiap dinilai\n\n\n19\n\n\n—\n\n\n\n\n\n\n13\n\n\nPublic Contribution Challenge\n\n\nSiap dinilai\n\n\n18\n\n\n—\n\n\n\n\n\n\n14\n\n\nAI-Mediated Communication Design\n\n\nSiap dinilai\n\n\n19\n\n\n—\n\n\n\n\n\n\n15\n\n\nCapstone Performance Portfolio\n\n\nSiap dinilai\n\n\n20\n\n\n—\n\n\n\n\n\n\nTidak ada yang cocok\n Kembali ke atas",
+    "text": "Perbarui metadata di bagian atas setiap file week-XX.qmd. Nilai status yang disarankan: Belum dimulai, Draft, Siap dinilai, Perlu revisi, atau Tercapai.",
+    "crumbs": [
+      "Beranda",
+      "Indeks Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/index.html#laporan-proyek-uas-kipp-triune-academic-commons",
+    "href": "portfolio/index.html#laporan-proyek-uas-kipp-triune-academic-commons",
+    "title": "Indeks Portfolio",
+    "section": "Laporan Proyek UAS — KIPP Triune Academic Commons",
+    "text": "Laporan Proyek UAS — KIPP Triune Academic Commons\nKontribusi artefak pada proyek UAS bersama (azral1962/kipp-triune-academic-commons, Tema 03 AI for Academic Writing, Tim 06):\n\nArtefak utama: S-W02 (03.02.02) — Revisi paragraf, koherensi, dan argumentasi (Pull Request #42)\nPeer review lintas tim: Review S-W01 (03.02.01) milik Tim 05 (Pull Request #44)\nPaper Diseminasi (TAIDA): Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi\nSlide Presentasi 5 Menit (TAIDA): Slide Showcase UAS — S-W02",
     "crumbs": [
       "Beranda",
       "Indeks Portfolio"
@@ -2111,6 +2122,102 @@
     "title": "Laporan UTS KIPP 2026 — Sesi 1",
     "section": "Bobot dan nilai akhir UTS",
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\n87,5 (usulan AI; perlu moderasi dosen)\n\n\nSesi 2a\n18%\nBT\n\n\nSesi 2b\n18%\nBT\n\n\nSesi 3a\n18%\nBT\n\n\nSesi 3b\n18%\nBT\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS: Belum dihitung (menunggu nilai makalah dan kelima sesi tersedia)."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html",
+    "href": "portfolio/UAS/paper.html",
+    "title": "Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi",
+    "section": "",
+    "text": "Kemudahan AI generatif menyusun draf akademik yang mulus dalam hitungan menit sering menciptakan rasa percaya diri semu sekaligus melemahkan kendali penulis atas argumen dan sumbernya. Dalam studi kasus Tema 03 (“Pengaruh Penggunaan AI Generatif terhadap Kemampuan Menulis Akademik Mahasiswa”, C-W01), survei terhadap 25 mahasiswa menunjukkan bahwa pemakaian AI untuk menulis draf berkorelasi negatif dengan rasa percaya diri menulis tanpa AI (\\(\\rho = -0{,}78\\); \\(p &lt; 0{,}001\\)), sementara wawancara dengan tiga mahasiswa luar tim (R01–R03) mengungkap kesulitan memeriksa sitasi yang tampak meyakinkan namun keliru. Untuk menjawab celah ini, artefak praktikum S-W02 (03.02.02): Revisi Paragraf, Koherensi, dan Argumentasi dirancang dalam proyek KIPP Triune Academic Commons sebagai prosedur tujuh langkah untuk merevisi paragraf bermasalah tanpa menyerahkan kepenulisan kepada AI. Menggunakan pendekatan Triune Intelligence, mahasiswa membaca kesatuan gagasan dan alur antarparagraf, membedakan klaim–bukti–penjelasan, memverifikasi sitasi hingga teks lengkap, serta memakai AI sebatas pengkritik gaya tanpa menulis ulang (P-W02). Hasil revisi peer review pada Pull Request #42 serta penerapan prinsipnya pada kasus C-W01 menunjukkan mekanisme ini membantu mendeteksi celah bukti secara terstruktur, dengan batasan jujur bahwa uji pengguna mandiri khusus dokumen S-W02 masih terus dilengkapi menuju status final.\nKata kunci: academic writing, koherensi paragraf, revisi berbantuan AI, verifikasi sitasi, Triune Intelligence, TAIDA.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Paper TAIDA (S-W02)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#abstrak",
+    "href": "portfolio/UAS/paper.html#abstrak",
+    "title": "Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi",
+    "section": "",
+    "text": "Kemudahan AI generatif menyusun draf akademik yang mulus dalam hitungan menit sering menciptakan rasa percaya diri semu sekaligus melemahkan kendali penulis atas argumen dan sumbernya. Dalam studi kasus Tema 03 (“Pengaruh Penggunaan AI Generatif terhadap Kemampuan Menulis Akademik Mahasiswa”, C-W01), survei terhadap 25 mahasiswa menunjukkan bahwa pemakaian AI untuk menulis draf berkorelasi negatif dengan rasa percaya diri menulis tanpa AI (\\(\\rho = -0{,}78\\); \\(p &lt; 0{,}001\\)), sementara wawancara dengan tiga mahasiswa luar tim (R01–R03) mengungkap kesulitan memeriksa sitasi yang tampak meyakinkan namun keliru. Untuk menjawab celah ini, artefak praktikum S-W02 (03.02.02): Revisi Paragraf, Koherensi, dan Argumentasi dirancang dalam proyek KIPP Triune Academic Commons sebagai prosedur tujuh langkah untuk merevisi paragraf bermasalah tanpa menyerahkan kepenulisan kepada AI. Menggunakan pendekatan Triune Intelligence, mahasiswa membaca kesatuan gagasan dan alur antarparagraf, membedakan klaim–bukti–penjelasan, memverifikasi sitasi hingga teks lengkap, serta memakai AI sebatas pengkritik gaya tanpa menulis ulang (P-W02). Hasil revisi peer review pada Pull Request #42 serta penerapan prinsipnya pada kasus C-W01 menunjukkan mekanisme ini membantu mendeteksi celah bukti secara terstruktur, dengan batasan jujur bahwa uji pengguna mandiri khusus dokumen S-W02 masih terus dilengkapi menuju status final.\nKata kunci: academic writing, koherensi paragraf, revisi berbantuan AI, verifikasi sitasi, Triune Intelligence, TAIDA.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Paper TAIDA (S-W02)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#pendahuluan-dilema-draf-rapi-dan-target-pembaca-a-attention-t-target",
+    "href": "portfolio/UAS/paper.html#pendahuluan-dilema-draf-rapi-dan-target-pembaca-a-attention-t-target",
+    "title": "Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi",
+    "section": "1 1. Pendahuluan: Dilema Draf Rapi dan Target Pembaca (A: Attention & T: Target)",
+    "text": "1 1. Pendahuluan: Dilema Draf Rapi dan Target Pembaca (A: Attention & T: Target)\nSetiap mahasiswa S1 yang menulis makalah, laporan praktikum, atau proposal penelitian hampir pasti pernah menghadapi momen yang sama: tenggat pengumpulan tinggal hitungan jam, draf awal terasa buntu, lalu AI generatif diminta membantu menyusun tulisan. Dalam beberapa detik, layar menampilkan paragraf-paragraf yang tertata rapi, memakai istilah akademik yang meyakinkan, bahkan lengkap dengan kutipan jurnal. Masalahnya, kerapian permukaan itu sering menipu penulisnya sendiri.\nData awal yang dihimpun dalam studi kasus pasangan tim kami di Tema 03 (“Pengaruh Penggunaan AI Generatif terhadap Kemampuan Menulis Akademik Mahasiswa”, kode C-W01) memperlihatkan adanya paradoks persepsi yang nyata. Dari survei 25 mahasiswa ITB lintas 11 fakultas/sekolah (23 di antaranya pengguna AI), makin sering mahasiswa memakai AI untuk langsung menulis draf, makin rendah rasa percaya diri mereka menulis secara mandiri tanpa AI (\\(\\rho = -0{,}78\\); \\(p &lt; 0{,}001\\)). Ironisnya, kelompok pengguna yang memakai AI sebagai “pengganti” penulis (\\(n = 4\\)) justru memberi skor tertinggi pada keyakinan bahwa kemampuan menulis mereka meningkat (\\(5{,}00\\) dari \\(5{,}00\\)), padahal skor percaya diri menulis tanpa AI mereka paling rendah (\\(2{,}00\\) dari \\(5{,}00\\)) (C-W01). Wawancara singkat saya dengan tiga mahasiswa di luar Tim 06 (kode anonim R01, R02, R03) memperkuat pola serupa: mereka bukan tidak ingin menulis dengan baik, tetapi kesulitan mencari referensi yang tepat, bingung memeriksa kecocokan isi sitasi dengan argumen paragraf, dan pernah menemukan sitasi AI yang tidak sesuai dengan paper aslinya (S-W02).\nTarget pembaca panduan S-W02 (03.02.02) adalah mahasiswa S1 (terutama tingkat 2–4) dan anggota komunitas pembelajar yang sedang menyusun karya ilmiah berbasis literatur menggunakan bantuan AI generatif. Target kompetensi terukur yang ingin dicapai pembaca setelah mempraktikkan artefak ini dalam 15–30 menit adalah: (1) mengidentifikasi satu ide utama tiap paragraf dan jembatan transisi antarparagraf, (2) memisahkan kalimat klaim, bukti, dan penjelasan dalam urutan argumen yang logis, (3) memverifikasi sitasi ke teks lengkap sumber primer sebelum mempertahankan klaim, dan (4) menggunakan AI secara terbatas sebagai pengkritik tanpa menghilangkan suara penulis.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Paper TAIDA (S-W02)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#konteks-masalah-mengapa-minta-ai-memperbaiki-paragraf-tidak-cukup-i-interest",
+    "href": "portfolio/UAS/paper.html#konteks-masalah-mengapa-minta-ai-memperbaiki-paragraf-tidak-cukup-i-interest",
+    "title": "Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi",
+    "section": "2 2. Konteks Masalah: Mengapa “Minta AI Memperbaiki Paragraf” Tidak Cukup (I: Interest)",
+    "text": "2 2. Konteks Masalah: Mengapa “Minta AI Memperbaiki Paragraf” Tidak Cukup (I: Interest)\nKetika menyadari sebuah paragraf terasa kaku atau kurang meyakinkan, jalan pintas yang paling sering dipilih mahasiswa adalah menyalin paragraf tersebut ke chatbot dan memberi perintah generik: “Perbaiki paragraf ini agar lebih akademik.” Cara ini justru memperbesar masalah karena dua alasan mendasar.\nPertama, AI mengoptimalkan kefasihan bahasa, bukan kebenaran bukti. Studi Walters dan Wilder (2023) membuktikan bahwa kutipan bibliografis yang dihasilkan model bahasa besar mengandung tingkat fabrikasi signifikan (55% pada GPT-3.5 dan 18% pada GPT-4) serta kesalahan substantif pada referensi yang memang ada (43% pada GPT-3.5 dan 24% pada GPT-4). Dalam praktik langsung pada kasus C-W01, ketika draf v0.1 baru mengambil ringkasan AI tanpa membuka teks lengkap, ditemukan kesalahan baca yang kritis: misalnya studi Zhao, Cox, dan Cai (2024) awalnya dirangkum seolah temuan utamanya adalah ketakutan mahasiswa akan “kehilangan suara pribadi”; setelah PDF lengkap dibuka, tiga kekhawatiran utama dalam studi itu ternyata informasi tidak akurat, ketakutan terdeteksi plagiarisme, dan ketergantungan — sedangkan kehilangan suara pribadi hanya disebut oleh satu peserta (C-W01; Zhao, Cox, & Cai, 2024). Temuan serupa muncul saat penguji eksternal Tema 03 menerapkan verifikasi draf berbantuan AI: U01 (Tim 10) mendapati AI salah menyimpulkan persentase 92% dari abstrak studi keamanan APK, sedangkan U02 (Tim 08) menangkap klaim sebab-akibat yang berlebihan (overclaim) dari studi korelasional (C-W01).\nKedua, penulisan ulang otomatis menggerus kepemilikan nalar penulis. Sebagaimana ditegaskan oleh Committee on Publication Ethics (COPE, 2023) dan panduan UNESCO (Miao & Holmes, 2023), alat AI tidak dapat memegang tanggung jawab kepengarangan karena tidak mampu mempertanggungjawabkan kebenaran isi tulisan. Jika kalimat demi kalimat diganti oleh AI, pembaca mungkin melihat tulisan yang seragam dan “halus”, tetapi penulis kehilangan kemampuan mempertahankan argumennya saat diuji secara lisan maupun revisi lanjutan.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Paper TAIDA (S-W02)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#memperkenalkan-s-w02-sebagai-solusi-dalam-triune-intelligence-d-desire",
+    "href": "portfolio/UAS/paper.html#memperkenalkan-s-w02-sebagai-solusi-dalam-triune-intelligence-d-desire",
+    "title": "Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi",
+    "section": "3 3. Memperkenalkan S-W02 sebagai Solusi dalam Triune Intelligence (D: Desire)",
+    "text": "3 3. Memperkenalkan S-W02 sebagai Solusi dalam Triune Intelligence (D: Desire)\nUntuk menjembatani kesenjangan antara draf kasar dan paragraf akademik yang dapat dipertanggungjawabkan, saya (mewakili Tim 06, Tema 03 AI for Academic Writing) menyusun artefak keterampilan S-W02 (03.02.02): Revisi Paragraf, Koherensi, dan Argumentasi (topics/03-academic-writing/02-skills/03-02-02-s-w02.qmd, diajukan melalui Pull Request #42). Alih-alih menjadi generator teks otomatis, S-W02 menerapkan kerangka Triune Intelligence secara konkret:\n\nIndividual Intelligence (Nalar & Kepemilikan Penulis): Mahasiswa memilih satu paragraf paling bermasalah terlebih dahulu, mengaudit fokus gagasan utamanya, menandai batas klaim–bukti–penjelasan, dan menulis ulang sendiri paragraf tersebut dengan urutan Klaim → Bukti → Penjelasan.\nArtificial Intelligence (Mitra Kritik Terbatas): Pada Langkah 4, AI hanya dipakai untuk memberi umpan balik diagnostik terhadap bagian yang kaku atau melompat menggunakan instruksi larangan menulis ulang (dan terhubung dengan prompt P-W02 Critical Writing Reviewer dari Tim 06).\nCollective Intelligence (Verifikasi Sumber & Uji Pembaca): Penulis memeriksa setiap kutipan ke DOI atau teks lengkap paper primer (mengikuti aturan K-W02 dan prinsip koherensi Purdue OWL), lalu menguji pemahaman kalimat utama kepada satu pembaca lain sebelum menyimpulkan revisi berhasil.\n\n\n3.1 Prosedur Tujuh Langkah dan Ilustrasi Perubahan\nAlur praktikum pada S-W02 terdiri atas tujuh langkah ringkas yang dikerjakan berurutan pada satu paragraf: (1) tandai satu ide utama yang terbaca dari kalimat pertama; (2) periksa alur antarkalimat serta sambungan kalimat terakhir paragraf sebelumnya ke kalimat pertama paragraf berikutnya; (3) beri label tiap kalimat sebagai Klaim, Bukti, atau Penjelasan; (4) minta AI mengkritik bagian kaku tanpa menulis ulang; (5) cek sitasi langsung ke sumber asli melalui DOI/Google Scholar; (6) susun ulang dengan pola Klaim → Bukti → Penjelasan; dan (7) verifikasi memakai rubrik lima kriteria (S-W02).\n\n\n\n\n\n\n\n\nAspek pembanding\nSebelum revisi (pola draf umum AI)\nSesudah diterapkan S-W02 (dengan sitasi terverifikasi)\n\n\n\n\nStruktur kalimat\n“AI generatif banyak dipakai mahasiswa. Mahasiswa merasa terbantu. Namun ada kekhawatiran tentang plagiarisme. Penelitian menunjukkan pengaruh berbeda…”\nKlaim fungsi draf awal → Bukti spesifik Zhao, Cox, & Cai (2024) tentang tujuan individual & tiga kekhawatiran utama → Penjelasan implikasi aturan pada cara pakai\n\n\nKoherensi antarparagraf\nDua paragraf berurutan berdiri sebagai blok terpisah tanpa kata kunci penghubung\nKalimat pembuka paragraf kedua mengulang kata kunci akhir paragraf pertama (“Kesalahan analisis seperti itu penting dicatat karena…”)\n\n\nJejak verifikasi\nKlaim umum tanpa sumber yang dibuka\nSetiap perubahan dicatat dalam format sebelum → masalah → sesudah → alasan, terhubung ke C-W01\n\n\n\n\n\n3.2 Bukti Uji, Peer Review, dan Transparansi Batasan\nKeandalan S-W02 saat ini ditopang oleh tiga bukti proses nyata sekaligus satu keterbatasan yang dinyatakan secara terbuka tanpa melebih-lebihkan klaim:\n\nBerbasis kebutuhan wawancara (R01–R03): Langkah 3 dan Langkah 5 dirancang langsung dari keluhan nyata tiga mahasiswa luar tim terkait kesulitan mencocokkan sitasi dan kebiasaan AI mengarang rujukan (S-W02).\nPeer review dan revisi substantif (PR #42): Pada 6 Desember 2026, reviewer lintas tim (Nathanael Louis Cahyono, Tim 05) memberikan status Request Changes dengan enam temuan konkret. Lima temuan langsung diselesaikan pada commit perbaikan 6c02fea: menyinkronkan status draft di metadata YAML, menambah langkah serta contoh konkret koherensi antarparagraf, mengganti placeholder sitasi dengan rujukan terverifikasi Zhao et al. (2024) serta sumber primer Purdue OWL, menautkan prompt P-W02 pada Langkah 4, dan menambahkan patokan kelulusan rubrik serta format jejak perbaikan.\nPenerapan prinsip pada ekosistem Tema 03: Prinsip S-W02 dipakai oleh penyusun kasus C-W01 pada tahap Act saat merevisi pembahasan survei (membantu koreksi interpretasi hipotesis H2 dan literatur Zhao et al., 2024 di antara total 9 kesalahan yang terdokumentasi), dan alur gabungan Tema 03 telah disimulasikan oleh penguji eksternal U01 (±35–45 menit, skor rubrik 19/20) serta U02 (±15 menit pada P-W02, skor 18/20) (Alur Belajar LP-03, PR #57).\nBatasan jujur yang belum tuntas: Sesuai Temuan 5 review PR #42, dokumen S-W02 sendiri masih menyandang status draft karena uji pengguna mandiri khusus oleh satu mahasiswa luar Tim 06 terhadap panduan 7 langkah S-W02 masih dalam tahap penyelesaian sebelum disahkan menjadi reviewed dan di-merge. Panduan ini juga dirancang untuk revisi per paragraf pada karya pendek; untuk skripsi atau bab panjang, siklusnya perlu diulang per subbab.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Paper TAIDA (S-W02)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#panduan-mulai-menggunakan-artefak-dalam-1530-menit-a-action",
+    "href": "portfolio/UAS/paper.html#panduan-mulai-menggunakan-artefak-dalam-1530-menit-a-action",
+    "title": "Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi",
+    "section": "4 4. Panduan Mulai Menggunakan Artefak dalam 15–30 Menit (A: Action)",
+    "text": "4 4. Panduan Mulai Menggunakan Artefak dalam 15–30 Menit (A: Action)\nPembaca dapat langsung mempraktikkan S-W02 hari ini tanpa menginstal perangkat lunak baru ataupun membuat akun berbayar:\n\nBuka panduan artefak: Akses berkas 03-02-02-s-w02.qmd pada PR #42 di repositori kipp-triune-academic-commons (atau lihat ringkasan visualnya pada Slide Showcase 5 Menit).\nPilih satu paragraf terlemah (5 menit): Ambil satu paragraf dari tugas kuliah atau draf artikelmu yang terasa paling melompat atau terlalu “berbau AI”, lalu jalankan Langkah 1–3 (uji kalimat pertama, cek sambungan dengan paragraf sebelumnya, dan beri label Klaim/Bukti/Penjelasan).\nJalankan kritik terkontrol & verifikasi sumber (10–15 menit): Gunakan prompt di Langkah 4 (atau P-W02) untuk meminta daftar bagian yang kaku tanpa mengizinkan AI menulis ulang, lalu buka minimal satu PDF/DOI rujukan utamanya di Langkah 5.\nTulis ulang, periksa rubrik, dan beri umpan balik (5–10 menit): Susun ulang paragraf dengan pola Klaim → Bukti → Penjelasan, catat perubahannya dalam format sebelum → masalah → sesudah → alasan, dan uji dengan Rubrik Sederhana (patokan lulus: nol kriteria di kolom Belum dan minimal 3 kriteria di kolom Baik). Jika ada langkah yang terasa membingungkan saat dicoba, silakan tinggalkan komentar uji coba di halaman PR #42 sebagai kontribusi balik bagi komunitas Tema 03.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Paper TAIDA (S-W02)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#penutup-portofolio-kontribusi-individual-dan-refleksi-integritas-ai",
+    "href": "portfolio/UAS/paper.html#penutup-portofolio-kontribusi-individual-dan-refleksi-integritas-ai",
+    "title": "Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi",
+    "section": "5 5. Penutup, Portofolio Kontribusi Individual, dan Refleksi Integritas AI",
+    "text": "5 5. Penutup, Portofolio Kontribusi Individual, dan Refleksi Integritas AI\nProyek UAS Triune Academic Commons menjadi ujian nyata bagi seluruh kompetensi yang saya pelajari selama satu semester di II2100 KIPP. Secara individual di Tim 06 (Tema 03 AI for Academic Writing), kontribusi utama saya terpusat pada perancangan, penulisan, dan revisi artefak keterampilan S-W02 (03.02.02) pada PR #42 (commit awal 2fafe63 dan revisi 6c02fea pada 6 Desember 2026), mulai dari wawancara eksploratori tiga mahasiswa luar tim (R01–R03), perumusan prosedur praktikum tujuh langkah, penyusunan contoh koherensi antarparagraf serta ilustrasi revisi terverifikasi, hingga integrasi lintas artefak dengan K-W01, K-W02, S-W01, P-W02, dan C-W01. Selain membangun artefak sendiri, saya menjalankan peran kolaborasi dan peer review lintas tim terhadap artefak S-W01 (03.02.01) milik Nathanael Louis Cahyono (Tim 05) pada PR #44 (review #6210196284). Dalam review tersebut, saya tidak hanya memeriksa kejelasan enam langkah dan validitas rujukan Purdue OWL/UNESCO/Roediger & Karpicke, tetapi juga mengidentifikasi satu privacy blocker kritis agar identitas asli penguji eksternal diubah menjadi kode anonim U01 (Tim 03) — masukan yang langsung ditindaklanjuti oleh penulis di branch kerja Tim 05.\nDari sisi perkembangan kompetensi komunikasi dan kerja sama, proses dua arah antara memberi review di PR #44 dan menerima enam temuan koreksi dari Nathanael di PR #42 melatih sikap humility dan closed-loop adaptation yang sebelumnya saya praktikkan di portfolio mingguan. Awalnya saya mengira contoh perbaikan satu paragraf sudah cukup memenuhi target kompetensi S-W02, dan hampir mengabaikan ketidaksinkronan keterangan status di header YAML dengan isi dokumen. Ketika reviewer menunjukkan bahwa janji “koherensi antarparagraf” belum memiliki langkah dan contoh konkret, serta placeholder [sumber yang sudah dicek] melemahkan daya ajar bagi pemula, saya tidak bersikap defensif: saya segera menambahkan contoh jembatan dua paragraf, menautkan sitasi nyata Zhao et al. (2024) dan Purdue OWL, serta tetap jujur mempertahankan status draft di commit 6c02fea karena uji pengguna eksternal khusus S-W02 memang belum selesai dijalankan.\nDalam hal pemanfaatan dan integritas AI, proyek ini mempertegas batas praktis antara Copilot dan kepengarangan manusia. AI membantu mempercepat penyusunan kerangka awal S-W02, menguji variasi kalimat ilustrasi sebelum–sesudah, serta menyaring alur TAIDA laporan ini. Namun, keputusan memilih masalah nyata dari wawancara R01–R03, penegasan aturan melarang AI menulis ulang draf mahasiswa, pemeriksaan silang setiap DOI dan temuan statistik pada C-W01, pemblokiran risiko privasi penguji di PR #44, serta keberanian mengakui status draft saat uji mandiri belum tuntas sepenuhnya merupakan tanggung jawab saya sebagai manusia. Karya akademik yang bernilai bukan karya yang paling cepat diselesaikan oleh mesin, melainkan panduan yang membuat pembacanya tetap berdaulat atas nalar, bukti, dan tulisannya sendiri.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Paper TAIDA (S-W02)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#daftar-pustaka-atribusi-ai-dan-pemetaan-taida",
+    "href": "portfolio/UAS/paper.html#daftar-pustaka-atribusi-ai-dan-pemetaan-taida",
+    "title": "Menjaga Suara Penulis dan Kebenaran Argumen di Tengah Draf AI yang Terlihat Rapi",
+    "section": "6 Daftar Pustaka, Atribusi AI, dan Pemetaan TAIDA",
+    "text": "6 Daftar Pustaka, Atribusi AI, dan Pemetaan TAIDA\n\n6.1 Daftar Pustaka\n\nBooth, W. C., Colomb, G. G., Williams, J. M., Bizup, J., & FitzGerald, W. T. (2016). The craft of research (4th ed.). University of Chicago Press. ISBN 978-0-226-23973-6.\nCommittee on Publication Ethics (COPE). (2023, 13 Februari). Authorship and AI tools [Position statement]. https://publicationethics.org/cope-position-statements/ai-author\nMiao, F., & Holmes, W. (2023). Guidance for generative AI in education and research. UNESCO. https://doi.org/10.54675/EWZM9535\nPurdue Online Writing Lab (OWL). (t.t.). On Paragraphs. https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html\nPurdue Online Writing Lab (OWL). (t.t.). Revising for Cohesion. https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/revising_for_cohesion.html\nTim 05 & Tim 06 II2100 KIPP. (2026). Case Study C-W01 (03.04.01): Revisi draf dengan jejak perbaikan (“Pengaruh Penggunaan AI Generatif terhadap Kemampuan Menulis Akademik Mahasiswa”) [PR #39] & Learning Path Tema 03 [PR #57]. Repositori azral1962/kipp-triune-academic-commons.\nManalu, O. O. (2026). Artefak S-W02 (03.02.02): Revisi paragraf, koherensi, dan argumentasi [PR #42]. Repositori azral1962/kipp-triune-academic-commons. https://github.com/azral1962/kipp-triune-academic-commons/pull/42\nWalters, W. H., & Wilder, E. I. (2023). Fabrication and errors in the bibliographic citations generated by ChatGPT. Scientific Reports, 13, 14045. https://doi.org/10.1038/s41598-023-41032-5\nZhao, X., Cox, A., & Cai, L. (2024). ChatGPT and the digitisation of writing. Humanities and Social Sciences Communications. https://doi.org/10.1057/s41599-024-02904-x\n\n\n\n6.2 Catatan Atribusi AI\n\nPada artefak S-W02 (PR #42): AI generatif digunakan sebagai copilot penyusunan struktur awal panduan dan contoh kalimat ilustrasi draf; seluruh wawancara R01–R03, pengecekan sumber Purdue OWL dan Zhao et al. (2024), serta perbaikan pasca-review Nathanael dilakukan oleh penulis manusia.\nPada penyusunan paper & slide UAS ini: AI membantu menyusun draf awal struktur TAIDA dan merapikan kerangka narasi dari data riil PR #42, PR #44, C-W01, dan LP-03; seluruh angka, kode PR, tautan DOI, dan status draft uji pengguna diverifikasi langsung terhadap repositori GitHub sumber dan ditulis secara bertanggung jawab oleh penulis.\n\n\n\n6.3 Tabel Pemetaan TAIDA\n\n\n\nTahap TAIDA\nSasaran & Fokus Komunikasi\nBukti & Elemen di Dalam Paper\n\n\n\n\nT — Target\nMahasiswa S1 tingkat 2–4 penulis karya ilmiah berbantuan AI\nBagian 1 menetapkan profil pengguna dan 4 target kompetensi terukur\n\n\nA — Attention\nMenggugat ilusi “draf AI rapi = tulisan sudah benar”\nBagian 1 mengangkat paradoks persepsi survei C-W01 (\\(\\rho = -0{,}78\\); kelompok pengganti PD \\(2{,}00\\) vs klaim naik \\(5{,}00\\)) dan wawancara R01–R03\n\n\nI — Interest\nMenjelaskan akar bahaya auto-rewrite & sitasi tak dicek\nBagian 2 menyajikan bukti fabrikasi sitasi (Walters & Wilder, 2023), koreksi Zhao et al. (2024) pada C-W01, serta temuan U01–U02\n\n\nD — Desire\nMenunjukkan mekanisme S-W02 + bukti realistis & batas jujur\nBagian 3 memaparkan kerangka Triune Intelligence, 7 langkah, contoh koherensi antarparagraf, revisi PR #42, dan pengakuan jujur status draft uji mandiri\n\n\nA — Action\nMengajak pembaca mempraktikkan pada 1 paragraf dalam 15–30 menit\nBagian 4 memberi 4 langkah mulai cepat, format sebelum → masalah → sesudah → alasan, rubrik kelulusan, serta ajakan uji balik di PR #42 & Slides",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Paper TAIDA (S-W02)"
+    ]
   },
   {
     "objectID": "examples/week-15.html",
@@ -4452,7 +4559,67 @@
     "href": "index.html#evidence-terbaru",
     "title": "Portfolio Pembelajaran",
     "section": "Evidence terbaru",
-    "text": "Evidence terbaru\nGunakan indeks portfolio untuk melihat status seluruh minggu. Halaman tersebut membaca field status, self_score, dan assessor_score dari setiap file evidence."
+    "text": "Evidence terbaru\nGunakan indeks portfolio untuk melihat status seluruh minggu. Halaman tersebut membaca field status, self_score, dan assessor_score dari setiap file evidence.\n\nLaporan Proyek UAS (Triune Academic Commons)\n\nPaper TAIDA (S-W02): Paper Diseminasi Artefak S-W02: Revisi Paragraf, Koherensi, dan Argumentasi\nSlide 5 Menit (S-W02): Slide Showcase RevealJS UAS"
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#revisi-paragraf-koherensi-argumentasi-s-w02",
+    "href": "portfolio/UAS/slides.html#revisi-paragraf-koherensi-argumentasi-s-w02",
+    "title": "Portfolio KIPP-2",
+    "section": "1. Revisi Paragraf, Koherensi, & Argumentasi (S-W02)",
+    "text": "1. Revisi Paragraf, Koherensi, & Argumentasi (S-W02)\nAttention + Target · Tema 03 AI for Academic Writing · Omerio Orlando Manalu (18225117)\n\n\n\n\n\nflowchart LR\n  A[\"Draf AI Cepat Rapi\"] --&gt; B[\"Percaya Diri Semu\"]\n  B --&gt; C[\"Kesenjangan: Klaim Tanpa Bukti\"]\n  C --&gt; D[\"Target: Mahasiswa S1 Penulis\"]\n  D --&gt; E[\"Kendali Argumen & Sitasi\"]\n\n\n\n\n\n\n\nSurvei C-W01 (n=25): makin sering AI menulis, PD mandiri makin turun.\nWawancara R01–R03: sulit mencari, mencocokkan, dan memeriksa kebenaran sitasi.\nTarget S-W02: mahasiswa S1 mampu merevisi paragraf dalam 15–30 menit.\n\n\nSelamat pagi Prof. Armein dan rekan-rekan. Saya Omerio Orlando Manalu dari Tim 06, Tema 03 AI for Academic Writing, membawakan artefak S-W02: Revisi Paragraf, Koherensi, dan Argumentasi. Kita mulai dari dilema nyata: mahasiswa sering mengira draf AI yang rapi berarti tulisannya sudah kuat. Padahal, survei tim kami pada kasus C-W01 terhadap 25 mahasiswa ITB menunjukkan paradoks persepsi: semakin sering AI dipakai menulis draf, semakin rendah rasa percaya diri menulis mandiri, dengan korelasi negatif kuat rho minus 0,78. Wawancara singkat dengan tiga mahasiswa luar tim, R01 sampai R03, juga mengungkap masalah berulang: mereka kesulitan mencocokkan klaim dengan bukti serta memeriksa sitasi AI. Karena itu, target S-W02 adalah mahasiswa S1 tingkat dua hingga empat agar mampu memegang kendali argumen dan sumbernya dalam 15 sampai 30 menit.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Slide 5 Menit (RevealJS)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#akar-masalah-risiko-perbaiki-paragraf-otomatis",
+    "href": "portfolio/UAS/slides.html#akar-masalah-risiko-perbaiki-paragraf-otomatis",
+    "title": "Portfolio KIPP-2",
+    "section": "2. Akar Masalah: Risiko “Perbaiki Paragraf” Otomatis",
+    "text": "2. Akar Masalah: Risiko “Perbaiki Paragraf” Otomatis\nInterest · Mengapa sekadar meminta AI menulis ulang gagal\n\n\n\n\n\nflowchart TD\n  subgraph A[\"Jalur AI Sembarangan\"]\n    P1[\"Perintah: Perbaiki Paragraf\"] --&gt; P2[\"Bahasa Halus Tanpa Cek\"]\n    P2 --&gt; P3[\"Risiko: Sitasi Fiktif & Suara Hilang\"]\n  end\n  subgraph B[\"Jalur Triune Intelligence\"]\n    T1[\"Audit Gagasan & Sitasi\"] --&gt; T2[\"Kritik Terbatas (P-W02)\"]\n    T2 --&gt; T3[\"Revisi Penulis Berbasis Bukti\"]\n  end\n\n\n\n\n\n\n\nAI mengejar kelancaran kata, bukan validitas isi paper asli.\nWalters & Wilder (2023): GPT-4 tetap memfabrikasi 18% sitasi bibliografi.\nUji C-W01: ringkasan abstrak AI salah baca 92% dan sebab-akibat.\n\n\nMengapa cara biasa meminta AI menulis ulang paragraf justru berbahaya? Karena model bahasa mengoptimalkan kelancaran kata, bukan kebenaran bukti. Riset Walters dan Wilder tahun 2023 menunjukkan bahwa bahkan pada GPT-4, 18 persen kutipan bibliografis masih terfabrikasi dan 24 persen referensi nyata mengandung kesalahan isi. Hal yang sama terjadi pada pengujian kasus C-W01 di kelompok kami: draf awal AI salah merangkum temuan utama studi Zhao dan kolega, dan penguji eksternal U01 serta U02 menemukan kesalahan baca angka 92 persen dari abstrak serta overclaim sebab-akibat dari studi korelasional. Jika mahasiswa langsung mengganti tulisannya dengan output AI, kesalahan itu justru makin tersembunyi di balik gaya bahasa yang rapi, sementara kepemilikan nalar penulis ikut hilang.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Slide 5 Menit (RevealJS)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#mekanisme-s-w02-tujuh-langkah-triune-intelligence",
+    "href": "portfolio/UAS/slides.html#mekanisme-s-w02-tujuh-langkah-triune-intelligence",
+    "title": "Portfolio KIPP-2",
+    "section": "3. Mekanisme S-W02: Tujuh Langkah Triune Intelligence",
+    "text": "3. Mekanisme S-W02: Tujuh Langkah Triune Intelligence\nDesire — Mekanisme · AI mengkritik, manusia menilai bukti dan menulis ulang\n\n\n\n\n\nflowchart LR\n  M1[\"1-2. Cek Ide & Transisi\"] --&gt; M2[\"3. Label Klaim-Bukti\"]\n  M2 --&gt; A1[\"4. Kritik P-W02 (No Rewrite)\"]\n  A1 --&gt; V1[\"5. Cek DOI / Teks Penuh\"]\n  V1 --&gt; M3[\"6. Tulis Ulang Penulis\"]\n  M3 --&gt; U1[\"7. Uji Pembaca & Rubrik\"]\n\n\n\n\n\n\n\nFokus pada satu paragraf bermasalah lewat tujuh langkah ringkas.\nLatih koherensi antarkalimat sekaligus jembatan kata kunci antarparagraf.\nLangkah 4 melarang AI menulis ulang agar suara penulis bertahan.\nTerhubung langsung dengan K-W01, K-W02, P-W02, dan jejak C-W01.\n\n\nDi sinilah S-W02 bekerja sebagai jembatan Triune Intelligence. Pertama, kecerdasan individu: mahasiswa memilih satu paragraf paling lemah, memeriksa satu ide utama di kalimat pertama, mengecek jembatan kata kunci antarparagraf, lalu menandai mana klaim, bukti, dan penjelasan. Kedua, kecerdasan artifisial yang dibatasi: pada langkah keempat, AI lewat template P-W02 hanya diminta mengkritik bagian yang kaku dengan larangan keras menulis ulang paragraf. Ketiga, kecerdasan kolektif: pada langkah kelima hingga ketujuh, penulis wajib membuka DOI atau teks penuh rujukan asli mengikuti aturan K-W02, menulis ulang sendiri dengan pola Klaim, Bukti, Penjelasan, lalu mengujikan kalimat utamanya ke pembaca lain serta rubrik evaluasi. Dengan begitu, AI membantu melihat titik buta tanpa merampas suara penulis.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Slide 5 Menit (RevealJS)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#bukti-proses-revisi-pr-42-dan-batasan-jujur",
+    "href": "portfolio/UAS/slides.html#bukti-proses-revisi-pr-42-dan-batasan-jujur",
+    "title": "Portfolio KIPP-2",
+    "section": "4. Bukti Proses, Revisi PR #42, dan Batasan Jujur",
+    "text": "4. Bukti Proses, Revisi PR #42, dan Batasan Jujur\nDesire — Bukti & Quality Gate · Transparan atas yang sudah teruji dan belum\n\n\n\n\n\nflowchart TD\n  W[\"Wawancara R01-R03\"] --&gt; SW[\"Artefak S-W02 (PR #42)\"]\n  N[\"Review Tim 05: 6 Temuan\"] --&gt; R[\"Revisi 6c02fea: 5/6 Selesai\"]\n  R --&gt; SW\n  C[\"Dipakai di C-W01 & LP-03\"] --&gt; SW\n  SW --&gt; B[\"Batas: Status Draft Menunggu Uji Mandiri\"]\n\n\n\n\n\n\n\nLima dari enam temuan review PR #42 sudah langsung diperbaiki.\nPrinsip S-W02 membantu melacak sembilan kesalahan pada kasus C-W01.\nSimulasi alur Tema 03 oleh penguji U01 meraih skor 19/20.\nStatus tetap draft: uji mandiri khusus S-W02 masih perlu dilengkapi.\n\n\nBagaimana bukti kualitasnya sejauh ini, dan apa batasannya? Saya menjaga transparansi bukti tanpa mengarang angka. Pertama, desain langkah S-W02 berakar dari wawancara tiga mahasiswa R01 sampai R03. Kedua, pada Pull Request 42, reviewer lintas tim Nathanael Louis dari Tim 05 memberikan enam temuan perbaikan, dan lima temuan langsung saya selesaikan pada commit 6c02fea—termasuk menambah contoh koherensi antarparagraf, rujukan Purdue OWL dan Zhao 2024, serta patokan lulus rubrik. Ketiga, prinsip S-W02 dipakai di kasus C-W01 yang berhasil mencatat sembilan kesalahan draf, dan alur Tema 03 meraih skor 19 per 20 pada simulasi penguji U01. Meski demikian, saya menyatakan jujur bahwa dokumen S-W02 masih berstatus draft karena uji pengguna mandiri khusus panduan tujuh langkahnya masih perlu diselesaikan sebelum merge.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Slide 5 Menit (RevealJS)"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#mulai-dalam-15-menit-ajakan-kolaborasi",
+    "href": "portfolio/UAS/slides.html#mulai-dalam-15-menit-ajakan-kolaborasi",
+    "title": "Portfolio KIPP-2",
+    "section": "5. Mulai dalam 15 Menit & Ajakan Kolaborasi",
+    "text": "5. Mulai dalam 15 Menit & Ajakan Kolaborasi\nAction · Coba pada satu paragraf hari ini\n\n\n\n\n\nflowchart LR\n  S1[\"1. Buka S-W02 (PR #42)\"] --&gt; S2[\"2. Pilih 1 Paragraf\"]\n  S2 --&gt; S3[\"3. Kritik & Cek DOI\"]\n  S3 --&gt; S4[\"4. Catat Jejak & Rubrik\"]\n  S4 --&gt; S5[\"5. Uji & Komen PR #42\"]\n\n\n\n\n\n\n\nAmbil satu paragraf tersulit, tidak perlu menunggu draf selesai utuh.\nCatat revisi memakai format: sebelum, masalah, sesudah, dan alasan.\nPatokan lulus rubrik: nol Belum dan minimal tiga kriteria Baik.\nCoba langsung dan laporkan langkah membingungkan pada Pull Request #42.\n\n\nBagaimana Anda bisa mencobanya hari ini dalam 15 sampai 30 menit? Pertama, buka berkas S-W02 pada Pull Request 42 atau ikuti tautan di paper UAS saya. Kedua, pilih satu saja paragraf dari makalah atau laporan kuliah Anda yang terasa paling lemah—tidak perlu menunggu seluruh naskah selesai. Ketiga, jalankan cek gagasan utama, gunakan prompt kritik P-W02 tanpa menulis ulang, dan buka minimal satu sumber aslinya sampai teks penuh atau DOI. Keempat, tulis ulang sendiri dan catat perubahan memakai format sebelum, masalah, sesudah, alasan, lalu periksa terhadap patokan lulus rubrik: tidak ada kriteria Belum dan minimal tiga kriteria Baik. Terakhir, jika ada langkah yang terasa membingungkan saat Anda uji, bantu lengkapi siklus uji coba dengan memberi umpan balik di Pull Request 42. Terima kasih.",
+    "crumbs": [
+      "Beranda",
+      "Proyek UAS",
+      "Slide 5 Menit (RevealJS)"
+    ]
   },
   {
     "objectID": "portfolio/UTS/hasil_2a.html",
